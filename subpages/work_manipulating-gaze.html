@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manipulating Gaze Visualizations — Artjom Becker</title>
+  <meta name="description" content="Hands-On HCI Research Plan #9 (WS 2026/2027): Investigating how spatial offsets and temporal lags in Mixed Reality shared-gaze visualizations affect collaborative performance, detection thresholds, and interpersonal trust.">
+  <meta property="og:title" content="Manipulating Gaze Visualizations — Artjom Becker">
+  <meta property="og:description" content="Mixed Reality Shared-Gaze HCI Research: Experimental design across Spatial Offset, Temporal Lag, Detection Thresholds, and Interpersonal Trust.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/images/gOj1MC01o5Xq7NNfNBfBqHlwSKM.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="/assets/images/r80xgKQe4rzVESowmR3KRK64fuE.png" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0A0A0E;
+      --surface: rgba(20, 20, 26, 0.92);
+      --surface-soft: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.11);
+      --accent: #FE3C01;
+      --accent-soft: rgba(254, 60, 1, 0.14);
+      --cyan: #38BDF8;
+      --text: #FFFFFF;
+      --text-muted: rgba(255, 255, 255, 0.72);
+      --text-dim: rgba(255, 255, 255, 0.48);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(254, 60, 1, 0.09) 0%, transparent 38%),
+        radial-gradient(circle at 88% 35%, rgba(56, 189, 248, 0.07) 0%, transparent 40%);
+    }
+
+    /* Header / Navbar matching portfolio */
+    header {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 26px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 100;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-family: 'Outfit', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-brand .asterisk {
+      color: var(--accent);
+      display: inline-block;
+      animation: spin 16s linear infinite;
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: rgba(255, 255, 255, 0.72);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover, nav a.active {
+      color: #FFFFFF;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 24px 24px 96px 24px;
+    }
+
+    /* Hero Header */
+    .hero {
+      padding: 40px 8px 36px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      align-self: flex-start;
+      padding: 7px 15px;
+      border-radius: 9999px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(254, 60, 1, 0.38);
+    }
+
+    .hero-eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+    .hero h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2.4rem, 5.4vw, 4.6rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      max-width: 18ch;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+      color: var(--text-muted);
+      max-width: 72ch;
+    }
+
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+      padding: 22px 26px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .meta-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+    }
+
+    .meta-value {
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* Visual Frames */
+    .visual-frame {
+      width: 100%;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0D0D12;
+      aspect-ratio: 16 / 9;
+      margin-top: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .visual-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Story / Explanatory Cards matching Kinopolis & AoM */
+    .story-card {
+      width: 100%;
+      margin: 56px auto 24px auto;
+      padding: 38px 44px;
+      background: linear-gradient(135deg, rgba(20, 20, 26, 0.94) 0%, rgba(12, 12, 16, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.42);
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+
+    .story-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .story-card:hover {
+      border-color: rgba(254, 60, 1, 0.45);
+      box-shadow: 0 20px 56px rgba(0, 0, 0, 0.52), 0 0 32px rgba(254, 60, 1, 0.14);
+    }
+
+    .card-tag {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(254, 60, 1, 0.35);
+    }
+
+    .card-tag::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    .story-card h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+    }
+
+    .story-card p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 78ch;
+    }
+
+    .rq-callout {
+      margin-top: 8px;
+      padding: 20px 24px;
+      border-left: 3px solid var(--accent);
+      background: rgba(254, 60, 1, 0.06);
+      border-radius: 0 14px 14px 0;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.12rem;
+      font-weight: 500;
+      color: #FFFFFF;
+    }
+
+    /* Grid Cards for Hypotheses & Variables */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .sub-card {
+      padding: 22px 24px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sub-card-kicker {
+      font-family: 'Outfit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .sub-card h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .sub-card p, .sub-card li {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .sub-card ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* Study Matrix Table */
+    .matrix-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 10px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      vertical-align: top;
+    }
+
+    th {
+      font-family: 'Outfit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.12);
+      color: #7DD3FC;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    /* Prior Work List */
+    .refs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .refs-list li {
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .refs-list strong {
+      color: #FFFFFF;
+    }
+
+    /* Next Project Banner */
+    .next-project {
+      margin-top: 88px;
+      padding: 40px 44px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      background: linear-gradient(135deg, rgba(254, 60, 1, 0.09) 0%, rgba(20, 20, 26, 0.92) 60%);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      text-decoration: none;
+      color: #FFFFFF;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .next-project:hover {
+      transform: translateY(-3px);
+      border-color: rgba(254, 60, 1, 0.55);
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.5);
+    }
+
+    .next-kicker {
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+    }
+
+    .next-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 4px;
+    }
+
+    .next-arrow {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    footer {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 28px 32px 48px 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: var(--text-dim);
+      font-size: 14px;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 960px) {
+      .meta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .story-card { padding: 28px 24px; }
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 20px 18px; }
+      nav { gap: 18px; font-size: 15px; }
+      main { padding: 12px 14px 72px 14px; }
+      .meta-strip { grid-template-columns: 1fr; }
+      .next-project { padding: 28px 24px; flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="nav-brand" href="/">ab <span class="asterisk">*</span></a>
+    <nav>
+      <a href="/work" class="active">work</a>
+      <a href="/about">about</a>
+      <a href="/lab">lab</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero-eyebrow">Hands-On HCI · Research Plan #9 · WS 2026/2027</span>
+      <h1>Manipulating Gaze Visualizations</h1>
+      <p class="hero-lead">
+        Investigating how subtle and aggressive manipulations of shared gaze cues in Mixed Reality
+        affect collaborative task performance, perceptual detection thresholds, and mutual trust.
+      </p>
+
+      <div class="meta-strip">
+        <div class="meta-item">
+          <span class="meta-label">Domain</span>
+          <span class="meta-value">Mixed Reality &amp; HCI</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Focus</span>
+          <span class="meta-value">Shared Gaze &amp; Trust</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Design</span>
+          <span class="meta-value">Mixed Within / Between</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Term</span>
+          <span class="meta-value">Winter 2026 / 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="visual-frame">
+      <img src="/assets/images/projects/gaze_hero.jpg" alt="Abstract 3D visualization of intersecting shared gaze beams in Mixed Reality">
+    </div>
+
+    <article class="story-card">
+      <span class="card-tag">01 · Motivation &amp; Research Gap</span>
+      <h2>When Shared Gaze Cues Are No Longer Veridical</h2>
+      <p>
+        Shared-gaze visualizations in Mixed Reality render where collaborators are looking in real time,
+        supporting joint attention, anticipation, and coordination. However, systematically altering
+        these cues — through spatial offsets, temporal lags, or amplification — remains unexplored
+        regarding its impact on interpersonal trust, task efficiency, and communication dynamics.
+      </p>
+      <p>
+        Currently, it is unknown how subtle, intentional manipulations of shared gaze points affect
+        user perception, deception detection, and joint performance in collaborative MR tasks.
+      </p>
+      <div class="rq-callout">
+        <strong>Research Question:</strong> How does the manipulation of shared gaze cues in Mixed Reality
+        influence collaborative task performance, mutual trust, and subjective user experience?
+      </div>
+    </article>
+
+    <div class="visual-frame">
+      <img src="/assets/images/projects/gaze_offset_lag.jpg" alt="Abstract visualization of spatial offset and temporal lag in gaze trajectories">
+    </div>
+
+    <article class="story-card">
+      <span class="card-tag">02 · Hypotheses</span>
+      <h2>Performance, Detection Threshold &amp; Interpersonal Trust</h2>
+      <p>
+        The study tests three core hypotheses linking cue distortion to coordination efficiency,
+        perceptual awareness, and social attribution:
+      </p>
+      <div class="grid-3">
+        <div class="sub-card">
+          <span class="sub-card-kicker">Hypothesis 1</span>
+          <h3>Task Performance</h3>
+          <p>
+            Manipulating gaze cues (e.g., via spatial offsets or temporal lags) significantly degrades
+            collaborative task completion and mutual coordination efficiency compared to unmanipulated baseline gaze.
+          </p>
+        </div>
+        <div class="sub-card">
+          <span class="sub-card-kicker">Hypothesis 2</span>
+          <h3>Detection Threshold</h3>
+          <p>
+            Users exhibit a distinct detection threshold: subtle gaze manipulations remain unnoticed,
+            whereas aggressive manipulations are consistently detected.
+          </p>
+        </div>
+        <div class="sub-card">
+          <span class="sub-card-kicker">Hypothesis 3</span>
+          <h3>Interpersonal Trust</h3>
+          <p>
+            Perceived manipulation of a collaborating user&rsquo;s gaze leads to decreased interpersonal
+            trust and lower perceived partner reliability.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <div class="visual-frame">
+      <img src="/assets/images/projects/gaze_threshold.jpg" alt="Abstract concentric glass waves representing subtle vs. aggressive detection thresholds">
+    </div>
+
+    <article class="story-card">
+      <span class="card-tag">03 · Experimental Design</span>
+      <h2>Independent &amp; Dependent Variables</h2>
+      <p>
+        A mixed experimental design isolates the type and intensity of gaze manipulation within subjects,
+        while framing awareness attribution between subjects (system fault vs. partner manipulation).
+      </p>
+      <div class="matrix-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Independent Variable</th>
+              <th>Levels</th>
+              <th>Design</th>
+              <th>Dependent Variables</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Manipulation Type</strong><br><span style="color:var(--text-dim);font-size:0.85rem;">Offset, lag, &hellip;</span></td>
+              <td>1. Baseline<br>2. Spatial Offset<br>3. Temporal Lag</td>
+              <td><span class="pill">Within Subjects</span></td>
+              <td>1. Task Completion Time<br>2. Error Rate</td>
+            </tr>
+            <tr>
+              <td><strong>Manipulation Intensity</strong></td>
+              <td>1. Subtle<br>2. Aggressive</td>
+              <td><span class="pill">Within Subjects</span></td>
+              <td>1. Awareness Rate<br>2. Perceived Gaze</td>
+            </tr>
+            <tr>
+              <td><strong>Awareness Attribution</strong></td>
+              <td>1. Perceived as System Fault<br>2. Perceived as Partner Manipulation</td>
+              <td><span class="pill">Between Subjects</span></td>
+              <td>1. Subjective Trust Score<br>2. Perceived Partner Reliability</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <div class="visual-frame">
+      <img src="/assets/images/projects/gaze_trust_collab.jpg" alt="Abstract 3D crystalline orbital spheres connected by a luminous optical bridge">
+    </div>
+
+    <article class="story-card">
+      <span class="card-tag">04 · Prior Work Foundation</span>
+      <h2>Key Literature &amp; Context</h2>
+      <p>
+        Anchored in foundational work on transformed social interaction and recent Mixed Reality
+        shared-gaze collaboration studies:
+      </p>
+      <ul class="refs-list">
+        <li><strong>Glaab (2026)</strong> — <em>Stop Peeking: What Mechanism Underlie Gaze Awareness?</em></li>
+        <li><strong>Rasch et al. (2026)</strong> — <em>Anticipation Without Acceleration: Benefits of Shared Gaze in Collocated Augmented Reality Collaboration</em></li>
+        <li><strong>Ma et al. (2025)</strong> — <em>EyeDraw: Investigating the Perceived Effects of Shared Gaze on Remote Collaborative Drawing</em></li>
+        <li><strong>Sung et al. (2021)</strong> — <em>Learners Learn More and Instructors Track Better with Real-time Gaze Sharing</em></li>
+        <li><strong>Bailenson et al. (2005)</strong> — <em>Transformed Social Interaction, Augmented Gaze, and Social Influence in Immersive Virtual Environments</em></li>
+      </ul>
+    </article>
+
+    <a class="next-project" href="/work/kinopolis">
+      <div>
+        <div class="next-kicker">next /</div>
+        <div class="next-title">Kinopolis Automation Suite</div>
+      </div>
+      <span class="next-arrow">&rarr;</span>
+    </a>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Artjom Becker</span>
+    <div style="display:flex;gap:20px;">
+      <a href="/work">work</a>
+      <a href="/about">about</a>
+      <a href="/lab">lab</a>
+      <a href="mailto:hi@artjombecker.com">hi@artjombecker.com</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const cards = document.querySelectorAll('.story-card');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      cards.forEach((c) => observer.observe(c));
+    })();
+  </script>
+</body>
+</html>
