@@ -461,7 +461,7 @@ function updateArchitectPage(filePath, isSubpage, isJumboAlias) {
         <div class="story-custom-bar" style="margin-top: 20px;">
           <a href="https://www.informatik.tu-darmstadt.de/" target="_blank" rel="noopener" class="aom-pill-btn aom-pill-primary">TU Darmstadt Fachbereich Informatik ↗</a>
           <a href="https://github.com/artjomartur" target="_blank" rel="noopener" class="aom-pill-btn aom-pill-secondary">GitHub: Artjom Becker ↗</a>
-          <a href="/work/kinopolis" class="aom-pill-btn aom-pill-secondary">Nächstes Projekt: Kinopolis Suite →</a>
+          <a href="/work/manipulating-gaze" class="aom-pill-btn aom-pill-secondary">Nächstes Projekt: Manipulating Gaze →</a>
           <a href="/work" class="aom-pill-btn aom-pill-outline">← Zurück zur Übersicht</a>
         </div>
       \`;
