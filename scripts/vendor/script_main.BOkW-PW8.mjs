@@ -303,7 +303,7 @@ e(() => {
       },
       m9lVh9iu2: {
         elements: { KvZUqDoxt: `indexfooter`, uUZyukORT: `top` },
-        page: I(() => import("./sxrbdkUd7C3_I0eiGAFpMjOr8I_cd5ZdoCS7_35zBZk.Dxvv5Hbc.mjs")),
+        page: I(() => import("./32HlDVUoWklNJ2hP8cNMBceM6HZeWNobADv0fcVpUDo.DWhtAncc.mjs")),
         path: `/work/tsui-wah-restaurant`,
       },
       f4PIrYHTh: {

@@ -731,8 +731,8 @@ e(() => {
                                   {
                                     pixelHeight: 1080,
                                     pixelWidth: 1920,
-                                    src: `../../assets/images/HdAhLhXFcjYIk90jhAgVc5DZy48.png`,
-                                    srcSet: `../../assets/images/HdAhLhXFcjYIk90jhAgVc5DZy48-6b48ce.png 512w,../../assets/images/HdAhLhXFcjYIk90jhAgVc5DZy48-11e07e.png 1024w,../../assets/images/HdAhLhXFcjYIk90jhAgVc5DZy48.png 1920w`,
+                                    src: `../../assets/images/projects/kinopolis_story_hero.jpg`,
+                                    srcSet: `../../assets/images/projects/kinopolis_story_hero.jpg 512w,../../assets/images/projects/kinopolis_story_hero.jpg 1024w,../../assets/images/projects/kinopolis_story_hero.jpg 1376w`,
                                   },
                                   ``
                                 ),
@@ -1630,9 +1630,9 @@ e(() => {
                       layout: O,
                       children: a(E, {
                         links: [
-                          { href: { webPageId: `Q1TLs1t8l` }, implicitPathVariables: void 0 },
-                          { href: { webPageId: `Q1TLs1t8l` }, implicitPathVariables: void 0 },
-                          { href: { webPageId: `Q1TLs1t8l` }, implicitPathVariables: void 0 },
+                          { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
+                          { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
+                          { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
                         ],
                         children: (e) =>
                           a(v, {
@@ -1660,7 +1660,7 @@ e(() => {
                                     height: `100%`,
                                     id: `fCYgpygZH`,
                                     layoutId: `fCYgpygZH`,
-                                    Pwy_evt22: `next / The Rev Playground!`,
+                                    Pwy_evt22: `next / Architect of Mind`,
                                     style: { maxWidth: `100%`, width: `100%` },
                                     variant: Y(`Irv2y1gkW`),
                                     width: `100%`,

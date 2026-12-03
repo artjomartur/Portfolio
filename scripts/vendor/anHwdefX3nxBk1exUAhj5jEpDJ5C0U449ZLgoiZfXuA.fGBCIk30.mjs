@@ -1238,9 +1238,9 @@ e(() => {
                       layout: k,
                       children: a(fe, {
                         links: [
-                          { href: { webPageId: `KCyUwDA56` }, implicitPathVariables: void 0 },
-                          { href: { webPageId: `KCyUwDA56` }, implicitPathVariables: void 0 },
-                          { href: { webPageId: `KCyUwDA56` }, implicitPathVariables: void 0 },
+                          { href: `/work/manipulating-gaze`, implicitPathVariables: void 0 },
+                          { href: `/work/manipulating-gaze`, implicitPathVariables: void 0 },
+                          { href: `/work/manipulating-gaze`, implicitPathVariables: void 0 },
                         ],
                         children: (e) =>
                           a(y, {
@@ -1268,7 +1268,7 @@ e(() => {
                                     height: `100%`,
                                     id: `lmZPakgNV`,
                                     layoutId: `lmZPakgNV`,
-                                    Pwy_evt22: `next / Jumbo Signatures`,
+                                    Pwy_evt22: `next / Manipulating Gaze Visualizations`,
                                     style: { maxWidth: `100%`, width: `100%` },
                                     variant: Y(`Irv2y1gkW`),
                                     width: `100%`,
