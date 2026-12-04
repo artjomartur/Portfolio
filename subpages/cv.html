@@ -4,896 +4,775 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Curriculum Vitae — Artjom Becker</title>
-  <meta name="description" content="Curriculum Vitae von Artjom Becker – Software Engineer & Informatikstudent an der TU Darmstadt. Zweisprachig (DE / EN) im modernen Tech/MIT-Stil als interaktive Ansicht und PDF-Download.">
+  <meta name="description" content="Curriculum Vitae von Artjom Becker – Software Engineer & Informatikstudent an der TU Darmstadt. Zweisprachig (DE / EN) im Portfolio-Design und als Original-PDF-Download.">
   <meta property="og:title" content="Curriculum Vitae — Artjom Becker">
-  <meta property="og:description" content="Software Engineer & Informatikstudent an der TU Darmstadt. Modernes Tech/MIT-Format, ATS-freundlich, als PDF verfügbar.">
+  <meta property="og:description" content="Software Engineer & Informatikstudent an der TU Darmstadt. Zweisprachiger Lebenslauf & PDF-Download.">
+  <meta property="og:url" content="https://artjombecker.com/cv">
   <meta property="og:type" content="website">
+  <link rel="canonical" href="https://artjombecker.com/cv">
+  <link rel="icon" href="/assets/images/gOj1MC01o5Xq7NNfNBfBqHlwSKM.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="/assets/images/r80xgKQe4rzVESowmR3KRK64fuE.png" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  
   <style>
     :root {
-      --bg: #0A0A0C;
-      --card-bg: #FFFFFF;
+      --bg: #0A0A0E;
+      --surface: rgba(20, 20, 26, 0.92);
+      --surface-soft: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.11);
       --accent: #FE3C01;
-      --accent-hover: #FF5522;
-      --text-dark: #111827;
-      --text-muted: #4B5563;
-      --text-light: #F3F4F6;
-      --border-color: #E5E7EB;
-      --glass-bg: rgba(22, 22, 26, 0.75);
-      --glass-border: rgba(255, 255, 255, 0.12);
-    }
-    
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    
-    body {
-      background-color: var(--bg);
-      color: #FFFFFF;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow-x: hidden;
-      background-image: 
-        radial-gradient(circle at 15% 20%, rgba(254, 60, 1, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 80%, rgba(255, 122, 26, 0.06) 0%, transparent 40%);
+      --accent-soft: rgba(254, 60, 1, 0.14);
+      --warm: #FF8A3D;
+      --text: #FFFFFF;
+      --text-muted: rgba(255, 255, 255, 0.72);
+      --text-dim: rgba(255, 255, 255, 0.48);
     }
 
-    /* Header Nav */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(254, 60, 1, 0.10) 0%, transparent 40%),
+        radial-gradient(circle at 88% 82%, rgba(255, 138, 61, 0.07) 0%, transparent 45%);
+    }
+
+    /* Header */
     header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
       width: 100%;
-      max-width: 1300px;
+      background: rgba(10, 10, 14, 0.80);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .nav-inner {
+      max-width: 1200px;
       margin: 0 auto;
-      padding: 24px 32px;
+      padding: 18px 28px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      z-index: 100;
     }
-
     .nav-brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       text-decoration: none;
-      color: #FFFFFF;
+      color: #fff;
       font-family: 'Outfit', sans-serif;
-      font-size: 28px;
+      font-size: 26px;
       font-weight: 800;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
-
     .nav-brand .asterisk {
-      color: #FFFFFF;
+      color: var(--accent);
       display: inline-block;
       animation: spin 16s linear infinite;
     }
-
-    @keyframes spin {
-      100% { transform: rotate(360deg); }
-    }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
 
     nav {
       display: flex;
       gap: 28px;
-      align-items: center;
       font-family: 'Outfit', sans-serif;
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
     }
-
     nav a {
-      color: rgba(255, 255, 255, 0.7);
+      color: var(--text-muted);
       text-decoration: none;
       transition: color 0.2s ease;
     }
+    nav a:hover, nav a.active { color: #fff; }
+    nav a.active { color: var(--accent); }
 
-    nav a:hover, nav a.active {
-      color: #FFFFFF;
+    /* Main container */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 52px 24px 80px;
     }
 
-    nav a.active {
-      color: var(--accent);
-    }
-
-    /* Page Intro */
-    .hero-section {
-      width: 100%;
-      max-width: 1000px;
-      margin: 20px auto 30px auto;
-      padding: 0 24px;
+    /* Hero */
+    .hero {
       text-align: center;
+      margin-bottom: 44px;
     }
-
     .hero-tag {
-      display: inline-block;
-      padding: 6px 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 15px;
       border-radius: 9999px;
-      background: rgba(254, 60, 1, 0.12);
-      border: 1px solid rgba(254, 60, 1, 0.35);
+      background: var(--accent-soft);
+      border: 1px solid rgba(254, 60, 1, 0.38);
       color: var(--accent);
       font-family: 'Outfit', sans-serif;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
-
-    .hero-title {
+    .hero-tag::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+    .hero h1 {
       font-family: 'Outfit', sans-serif;
-      font-size: clamp(32px, 4.5vw, 56px);
+      font-size: clamp(36px, 5.2vw, 62px);
       font-weight: 800;
       letter-spacing: -0.03em;
-      line-height: 1.1;
-      margin-bottom: 12px;
+      line-height: 1.06;
+      margin-bottom: 14px;
+    }
+    .hero-sub {
+      font-size: clamp(16px, 1.4vw, 19px);
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 22px;
     }
 
-    .hero-subtitle {
-      font-size: clamp(16px, 1.3vw, 19px);
-      color: rgba(255, 255, 255, 0.7);
-      max-width: 650px;
-      margin: 0 auto 28px auto;
-      line-height: 1.5;
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s, transform 0.2s;
+    }
+    .contact-chip:hover {
+      border-color: rgba(254, 60, 1, 0.55);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+    .contact-chip .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
     }
 
-    /* Action Bar */
+    /* Controls Bar */
     .action-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 40px;
+      gap: 12px;
     }
-
     .lang-switcher {
       display: inline-flex;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
       border-radius: 9999px;
       padding: 4px;
-      backdrop-filter: blur(12px);
     }
-
     .lang-btn {
       background: transparent;
       border: none;
-      color: rgba(255, 255, 255, 0.7);
+      color: var(--text-muted);
+      font-family: 'Outfit', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
       padding: 8px 18px;
       border-radius: 9999px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 14px;
-      font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-
     .lang-btn.active {
-      background: #FFFFFF;
-      color: #0A0A0C;
-      font-weight: 700;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-    }
-
-    .btn-download-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 24px;
-      border-radius: 9999px;
       background: var(--accent);
-      color: #FFFFFF;
-      font-family: 'Outfit', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 4px 20px rgba(254, 60, 1, 0.35);
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(254, 60, 1, 0.35);
     }
-
-    .btn-download-primary:hover {
-      background: var(--accent-hover);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 28px rgba(254, 60, 1, 0.55);
-    }
-
-    .btn-download-secondary {
+    .btn-primary, .btn-secondary {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 12px 24px;
+      padding: 10px 20px;
       border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(12px);
-      font-family: 'Outfit', sans-serif;
-      font-size: 15px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-
-    .btn-download-secondary:hover {
-      background: rgba(255, 255, 255, 0.16);
-      transform: translateY(-2px);
-    }
-
-    .btn-print {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 12px 20px;
-      border-radius: 9999px;
-      background: transparent;
-      color: rgba(255, 255, 255, 0.6);
-      border: 1px solid rgba(255, 255, 255, 0.14);
       font-family: 'Outfit', sans-serif;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 700;
+      text-decoration: none;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-
-    .btn-print:hover {
-      color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.4);
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border: 1px solid var(--accent);
+      box-shadow: 0 6px 20px rgba(254, 60, 1, 0.28);
+    }
+    .btn-primary:hover {
+      background: #ff5522;
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: rgba(254, 60, 1, 0.55);
+      background: rgba(254, 60, 1, 0.10);
+      transform: translateY(-1px);
     }
 
-    /* Resume Document Wrapper (Sheet) */
-    .sheet-wrapper {
-      width: 100%;
-      max-width: 900px;
-      margin: 0 auto 60px auto;
-      padding: 0 20px;
+    /* Section Layout */
+    .cv-section {
+      margin-bottom: 36px;
     }
-
-    .resume-sheet {
-      background: #FFFFFF;
-      color: var(--text-dark);
-      border-radius: 12px;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.1);
-      padding: 48px 56px;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.45;
-      font-size: 13.5px;
-    }
-
-    /* Resume Typography (MIT Style) */
-    .resume-header {
-      text-align: center;
-      margin-bottom: 20px;
-      padding-bottom: 16px;
-      border-bottom: 1.5px solid #111827;
-    }
-
-    .resume-name {
-      font-family: 'Outfit', sans-serif;
-      font-size: 32px;
-      font-weight: 800;
-      color: #111827;
-      letter-spacing: -0.02em;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .resume-headline {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 8px;
-    }
-
-    .resume-contact {
+    .section-head {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+      align-items: center;
       gap: 12px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-
-    .resume-contact a {
-      color: #111827;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-
-    .resume-section {
       margin-bottom: 18px;
     }
-
-    .resume-section-title {
+    .section-num {
       font-family: 'Outfit', sans-serif;
-      font-size: 15px;
+      font-size: 12px;
       font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #111827;
-      border-bottom: 1.2px solid #111827;
-      padding-bottom: 2px;
-      margin-bottom: 10px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(254, 60, 1, 0.35);
+      padding: 3px 10px;
+      border-radius: 9999px;
+      letter-spacing: 0.08em;
+    }
+    .section-head h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(20px, 2.2vw, 26px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .section-line {
+      height: 1px;
+      flex: 1;
+      background: rgba(255, 255, 255, 0.08);
     }
 
-    .resume-item {
-      margin-bottom: 11px;
+    /* Glass Cards */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .cv-card {
+      background: linear-gradient(135deg, rgba(22, 22, 29, 0.94) 0%, rgba(13, 13, 18, 0.96) 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 28px;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .cv-card:hover {
+      border-color: rgba(254, 60, 1, 0.45);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48), 0 0 28px rgba(254, 60, 1, 0.10);
+      transform: translateY(-2px);
+    }
+    a.cv-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
     }
 
-    .resume-item-header {
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .card-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .card-meta {
+      font-family: 'Outfit', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--warm);
+      background: rgba(255, 138, 61, 0.12);
+      border: 1px solid rgba(255, 138, 61, 0.28);
+      padding: 3px 11px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+    .card-sub {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 2px;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
     }
-
-    .resume-item-title {
-      font-weight: 700;
-      font-size: 13.5px;
-      color: #111827;
+    .card-role {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--accent);
     }
-
-    .resume-item-location, .resume-item-date {
-      font-size: 12px;
-      color: var(--text-muted);
-      font-style: italic;
+    .card-loc {
+      font-size: 13px;
+      color: var(--text-dim);
     }
-
-    .resume-item-sub {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12.5px;
-      font-style: italic;
-      color: #374151;
-      margin-bottom: 4px;
-    }
-
-    .resume-bullets {
-      list-style-type: disc;
-      padding-left: 18px;
-      color: #374151;
-      font-size: 12.5px;
-    }
-
-    .resume-bullets li {
-      margin-bottom: 3px;
-      line-height: 1.4;
-    }
-
-    .skills-grid {
+    .bullets {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      font-size: 12.5px;
-      color: #374151;
+      gap: 6px;
     }
-
-    .skills-grid strong {
-      color: #111827;
-      font-weight: 700;
+    .bullets li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
     }
-
-    /* Language content switching */
-    .lang-de { display: block; }
-    .lang-en { display: none; }
-
-    body.show-en .lang-de { display: none !important; }
-    body.show-en .lang-en { display: block !important; }
-
-    /* Footer */
-    footer {
-      width: 100%;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 40px 24px;
-      margin-top: auto;
-      text-align: center;
-      background: rgba(10, 10, 12, 0.8);
+    .bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
     }
-
-    .footer-brand {
+    .bullets strong { color: #fff; }
+    .card-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .card-link-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
       font-family: 'Outfit', sans-serif;
-      font-size: 64px;
-      font-weight: 900;
-      letter-spacing: -0.04em;
-      color: #FFFFFF;
-      line-height: 1;
-      margin-bottom: 12px;
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.6);
-      margin-top: 16px;
-    }
-
-    .footer-links a {
-      color: rgba(255, 255, 255, 0.8);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .footer-links a:hover {
+      font-size: 13px;
+      font-weight: 700;
       color: var(--accent);
     }
 
-    /* PRINT STYLESHEET */
-    @media print {
-      @page {
-        margin: 0.8cm 1.0cm;
-        size: A4 portrait;
-      }
-      body {
-        background: #FFFFFF !important;
-        color: #000000 !important;
-        background-image: none !important;
-      }
-      header, .hero-section, .action-bar, footer {
-        display: none !important;
-      }
-      .sheet-wrapper {
-        padding: 0 !important;
-        margin: 0 !important;
-        max-width: 100% !important;
-      }
-      .resume-sheet {
-        box-shadow: none !important;
-        padding: 0 !important;
-        border-radius: 0 !important;
-      }
-      .resume-name {
-        color: #000000 !important;
-      }
-      a {
-        color: #000000 !important;
-        text-decoration: none !important;
-      }
+    /* Skills Pills */
+    .skill-group-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--warm);
+      margin-bottom: 10px;
+    }
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skill-pill {
+      padding: 6px 12px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.88);
+    }
+    .skill-pill.highlight {
+      background: var(--accent-soft);
+      border-color: rgba(254, 60, 1, 0.35);
+      color: #fff;
     }
 
-    @media (max-width: 768px) {
-      .resume-sheet {
-        padding: 28px 20px;
-      }
-      .resume-item-header, .resume-item-sub {
-        flex-direction: column;
-      }
-      .resume-item-location, .resume-item-date {
-        margin-top: 2px;
-      }
+    /* Language visibility */
+    .lang-de { display: none; }
+    body.show-en .lang-en { display: block; }
+    body.show-en .lang-de { display: none; }
+    body:not(.show-en) .lang-en { display: none; }
+    body:not(.show-en) .lang-de { display: block; }
+
+    /* Footer */
+    footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 24px 48px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--text-dim);
+    }
+    .footer-brand {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 900;
+      color: #fff;
+    }
+    .footer-brand span { color: var(--accent); }
+    .footer-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 720px) {
+      .nav-inner { padding: 14px 18px; }
+      nav { gap: 16px; font-size: 15px; }
+      .cv-card { padding: 20px; }
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      header, .action-bar, footer { display: none !important; }
+      body { background: #fff !important; color: #111 !important; }
+      .cv-card { background: #fff !important; color: #111 !important; border: 1px solid #ddd !important; box-shadow: none !important; break-inside: avoid; }
+      .card-title, .bullets strong { color: #111 !important; }
+      .bullets li, .card-desc { color: #333 !important; }
     }
   </style>
 </head>
 <body class="show-en">
 
-  <!-- Header -->
   <header>
-    <a href="/" class="nav-brand">
-      <span>ab</span>
-      <span class="asterisk">*</span>
-    </a>
-    <nav>
-      <a href="/work">work</a>
-      <a href="/about">about</a>
-      <a href="/cv" class="active">cv</a>
-      <a href="/lab">lab</a>
-    </nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-brand"><span>ab</span><span class="asterisk">*</span></a>
+      <nav>
+        <a href="/work">work</a>
+        <a href="/about">about</a>
+        <a href="/cv" class="active">cv</a>
+        <a href="/lab">lab</a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero-section">
-    <div class="hero-tag">Curriculum Vitae</div>
-    <h1 class="hero-title">Artjom Becker</h1>
-    <p class="hero-subtitle">Software Engineer & Informatikstudent an der TU Darmstadt.<br>Bilinguales Tech-Resume (MIT-Style), ATS-optimiert & druckfertig.</p>
+  <main>
+    <section class="hero">
+      <div class="hero-tag">Curriculum Vitae</div>
+      <h1>Artjom Becker</h1>
+      <p class="hero-sub lang-en">Software Engineer &amp; Computer Science Student at TU Darmstadt — Distributed Systems, Full-Stack Architecture &amp; Interactive 3D.</p>
+      <p class="hero-sub lang-de">Software Engineer &amp; Informatikstudent an der TU Darmstadt — Verteilte Systeme, Full-Stack-Architektur &amp; Interaktive 3D-Systeme.</p>
 
-    <!-- Controls -->
-    <div class="action-bar">
-      <div class="lang-switcher">
-        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English (MIT-Style)</button>
-        <button id="btn-de" class="lang-btn" onclick="setLang('de')">Deutsch (Akademisch)</button>
+      <div class="contact-strip">
+        <span class="contact-chip"><span class="dot"></span><span class="lang-en">Darmstadt, Germany</span><span class="lang-de">Darmstadt, Deutschland</span></span>
+        <a class="contact-chip" href="mailto:hi@artjombecker.com"><span class="dot"></span>hi@artjombecker.com</a>
+        <a class="contact-chip" href="https://artjombecker.com" target="_blank" rel="noopener"><span class="dot"></span>artjombecker.com</a>
+        <a class="contact-chip" href="https://github.com/artjomartur" target="_blank" rel="noopener"><span class="dot"></span>github.com/artjomartur</a>
       </div>
 
-      <a id="download-primary-btn" href="/assets/docs/Artjom_Becker_CV_EN.pdf" download="Artjom_Becker_CV_EN.pdf" class="btn-download-primary">
-        <span>Download PDF (EN)</span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-      </a>
-
-      <a id="download-secondary-btn" href="/assets/docs/Artjom_Becker_CV_DE.pdf" download="Artjom_Becker_CV_DE.pdf" class="btn-download-secondary">
-        <span>Download PDF (DE)</span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-      </a>
-
-      <button onclick="window.print()" class="btn-print" title="Print as PDF">
-        <span>Print 🖨️</span>
-      </button>
-    </div>
-  </section>
-
-  <!-- Resume Sheet Preview -->
-  <main class="sheet-wrapper">
-    <div class="resume-sheet">
-      
-      <!-- Resume Header -->
-      <div class="resume-header">
-        <h1 class="resume-name">Artjom Becker</h1>
-        <div class="resume-headline lang-en">Software Engineer &amp; CS Student at TU Darmstadt</div>
-        <div class="resume-headline lang-de">Software Engineer &amp; Informatikstudent an der TU Darmstadt</div>
-        <div class="resume-contact">
-          <span class="lang-en">Darmstadt, Germany</span>
-          <span class="lang-de">Darmstadt, Deutschland</span>
-          <span>•</span>
-          <a href="mailto:hi@artjombecker.com">hi@artjombecker.com</a>
-          <span>•</span>
-          <a href="https://artjom-portfolio.5zm9ccr6m9.workers.dev" target="_blank">Portfolio</a>
-          <span>•</span>
-          <a href="https://github.com/artjomartur" target="_blank">github.com/artjomartur</a>
+      <div class="action-bar">
+        <div class="lang-switcher">
+          <button id="btn-de" class="lang-btn" onclick="setLang('de')">Deutsch</button>
+          <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
         </div>
+        <a id="download-primary-btn" href="/assets/docs/Artjom_Becker_CV_EN.pdf" download="Artjom_Becker_CV_EN.pdf" class="btn-primary">
+          <span>Original PDF (EN) ↓</span>
+        </a>
+        <a href="/assets/docs/Artjom_Becker_CV_DE.pdf" download="Artjom_Becker_CV_DE.pdf" class="btn-secondary">
+          <span>Original PDF (DE) ↓</span>
+        </a>
       </div>
+    </section>
 
-      <!-- ================= ENGLISH CONTENT ================= -->
-      <div class="lang-en">
-        <!-- Education -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Education</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Technical University of Darmstadt (TU Darmstadt)</span>
-              <span class="resume-item-location">Darmstadt, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>B.Sc. in Computer Science (Informatik)</span>
-              <span class="resume-item-date">Oct 2023 – Present</span>
-            </div>
-            <ul class="resume-bullets">
-              <li><strong>Focus</strong>: Software Engineering, Distributed Systems, Cloud Architecture &amp; Telecooperation.</li>
-            </ul>
+    <!-- ================= ENGLISH ================= -->
+    <div class="lang-en">
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">01</span><h2>Education</h2><span class="section-line"></span></div>
+        <div class="cards-stack">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Technical University of Darmstadt (TU Darmstadt)</div><span class="card-meta">Oct 2023 – Present</span></div>
+            <div class="card-sub"><span class="card-role">B.Sc. in Computer Science (Informatik)</span><span class="card-loc">Darmstadt, Germany</span></div>
+            <ul class="bullets"><li><strong>Focus:</strong> Software Engineering, Distributed Systems, Cloud Architecture &amp; Telecooperation.</li></ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Goethe University Frankfurt</span>
-              <span class="resume-item-location">Frankfurt am Main, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Studies in Computer Science</span>
-              <span class="resume-item-date">Oct 2021 – Sep 2023</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Foundations of theoretical computer science, algorithms and data structures, linear algebra, and discrete mathematics.</li>
-            </ul>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Goethe University Frankfurt</div><span class="card-meta">Oct 2021 – Sep 2023</span></div>
+            <div class="card-sub"><span class="card-role">Studies in Computer Science</span><span class="card-loc">Frankfurt am Main, Germany</span></div>
+            <ul class="bullets"><li>Foundations of theoretical computer science, algorithms &amp; data structures, linear algebra, and discrete mathematics.</li></ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Gymnasiale Oberstufe / High School</span>
-              <span class="resume-item-location">Hessen, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Abitur (General Higher Education Entrance Qualification)</span>
-              <span class="resume-item-date">Graduated 2021</span>
-            </div>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Gymnasiale Oberstufe / High School</div><span class="card-meta">Graduated 2021</span></div>
+            <div class="card-sub"><span class="card-role">Abitur (General Higher Education Entrance Qualification)</span><span class="card-loc">Hessen, Germany</span></div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Experience & Leadership -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Experience &amp; Academic Leadership</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Technical University of Darmstadt</span>
-              <span class="resume-item-location">Darmstadt, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Lead Teaching Assistant &amp; Agile Project Coordinator (HiWi TPSE)</span>
-              <span class="resume-item-date">Dec 2026 – Present</span>
-            </div>
-            <ul class="resume-bullets">
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">02</span><h2>Experience &amp; Academic Leadership</h2><span class="section-line"></span></div>
+        <div class="cards-stack">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Technical University of Darmstadt</div><span class="card-meta">Dec 2026 – Present</span></div>
+            <div class="card-sub"><span class="card-role">Lead Teaching Assistant &amp; Agile Project Coordinator (HiWi TPSE)</span><span class="card-loc">Darmstadt, Germany</span></div>
+            <ul class="bullets">
               <li>Lead coordinator in the TPSE Agile Software Engineering Practicum, mentoring 15+ student team leads and overseeing 100+ software developers.</li>
               <li>Facilitated sprint plannings, milestone retrospectives, architectural design reviews, and resolved cross-team blockers.</li>
             </ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Kinopolis</span>
-              <span class="resume-item-location">Hessen, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Cinema Service Associate</span>
-              <span class="resume-item-date">Apr 2026 – Present</span>
-            </div>
-            <ul class="resume-bullets">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Kinopolis</div><span class="card-meta">Apr 2026 – Present</span></div>
+            <div class="card-sub"><span class="card-role">Cinema Service Associate</span><span class="card-loc">Hessen, Germany</span></div>
+            <ul class="bullets">
               <li>Front-of-house service, high-volume ticket admission, guest relations, and confectionery sales during peak screening hours.</li>
-              <li><strong>Voluntary Initiative</strong>: Conceived and engineered the <em>Kinopolis Automation Suite</em> on own initiative — a macOS operational desktop client with instant QR verification and local offline seat caching to streamline theater turnover.</li>
+              <li><strong>Voluntary Initiative:</strong> Conceived and engineered the <em>Kinopolis Automation Suite</em> — macOS operational suite with &lt;100 ms offline QR check-in and live seat sync.</li>
             </ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Exinpa</span>
-              <span class="resume-item-location">Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Working Student (Werkstudent)</span>
-              <span class="resume-item-date">Aug 2025 – Jan 2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Developed educational modules and prepared academic seminar presentations bridging Computer Science and Psychology.</li>
-            </ul>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Exinpa</div><span class="card-meta">Aug 2025 – Jan 2026</span></div>
+            <div class="card-sub"><span class="card-role">Working Student (Werkstudent)</span><span class="card-loc">Germany</span></div>
+            <ul class="bullets"><li>Preparation and structuring of academic seminar materials at the intersection of computer science and cognitive psychology.</li></ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Retail &amp; Gastronomy (Aramark, Rewe, dm)</span>
-              <span class="resume-item-location">Frankfurt &amp; Darmstadt, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Customer Service &amp; Logistics Associate</span>
-              <span class="resume-item-date">Sep 2019 – 2025</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>High-stress customer-facing service, POS transactions, inventory logistics, and fast-paced team coordination.</li>
-            </ul>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Retail &amp; Hospitality (Aramark, Rewe, dm)</div><span class="card-meta">Sep 2019 – 2025</span></div>
+            <div class="card-sub"><span class="card-role">Service, Cashier &amp; Logistics Associate</span><span class="card-loc">Frankfurt &amp; Darmstadt</span></div>
+            <ul class="bullets"><li>High-volume customer service, point-of-sale operations, inventory logistics, and fast-paced team collaboration.</li></ul>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Volunteering -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Volunteering &amp; Community</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Student Residence Hall Darmstadt (Wohnheim)</span>
-              <span class="resume-item-location">Darmstadt, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Network Tutor (Netztutor)</span>
-              <span class="resume-item-date">Dec 2026 – Present</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Administered residential network infrastructure; provided 1st-level technical support, Ethernet/Wi-Fi onboarding, and network troubleshooting for over 200 resident students.</li>
-            </ul>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">03</span><h2>Voluntary Engagement</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Student Dormitory Darmstadt</div><span class="card-meta">Dec 2026 – Present</span></div>
+            <div class="card-sub"><span class="card-role">Network Tutor</span><span class="card-loc">Darmstadt, Germany</span></div>
+            <p class="card-desc">Dormitory network infrastructure administration, first-level IT support, and LAN/WLAN troubleshooting for 200+ residents.</p>
           </div>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">SG Bornheim</div><span class="card-meta">Nov 2025 – Mar 2026</span></div>
+            <div class="card-sub"><span class="card-role">Assistant Gymnastics Coach</span><span class="card-loc">Frankfurt am Main</span></div>
+            <p class="card-desc">Coached youth gymnastics groups, fostered motor skill development, and ensured strict safety compliance.</p>
+          </div>
+        </div>
+      </section>
 
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">SG Bornheim</span>
-              <span class="resume-item-location">Frankfurt am Main, Germany</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Assistant Gymnastics Coach (Assistenztrainer Turnen)</span>
-              <span class="resume-item-date">Nov 2025 – Mar 2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Supervised and coached youth gymnastics sessions, guided motor skills development, and maintained strict safety standards.</li>
-            </ul>
-          </div>
-        </section>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">04</span><h2>Selected Projects</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <a href="/work/kinopolis" class="cv-card">
+            <div class="card-top"><div class="card-title">Kinopolis Automation Suite</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">React · TypeScript · Cloudflare Workers · D1 SQL</span></div>
+            <p class="card-desc">Real-time 8-hall operations suite with peak radar, &lt;100 ms offline QR check-in (-35% turnaround), and 1-click shift reports.</p>
+            <span class="card-link-hint">View project →</span>
+          </a>
+          <a href="/work/architect-of-mind" class="cv-card">
+            <div class="card-top"><div class="card-title">Architect of Mind</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">Unity 3D · C# · Blender · Cognitive Systems</span></div>
+            <p class="card-desc">Interactive 3D CBT puzzle game developed at TU Darmstadt, turning cognitive restructuring into spatial bridge-building.</p>
+            <span class="card-link-hint">View project →</span>
+          </a>
+          <a href="/work/manipulating-gaze" class="cv-card">
+            <div class="card-top"><div class="card-title">Manipulating Gaze Visualizations</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">Mixed Reality · Shared Gaze · HCI Research</span></div>
+            <p class="card-desc">Experimental study on spatial offsets and temporal lags in MR shared-gaze cues and their impact on trust and performance.</p>
+            <span class="card-link-hint">View project →</span>
+          </a>
+        </div>
+      </section>
 
-        <!-- Featured Projects -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Featured Projects</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Architect of Mind | Unity 3D, C#, Blender, Interactive Systems</span>
-              <span class="resume-item-date">2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Interactive 3D application developed at TU Darmstadt translating cognitive behavioral restructuring into physical architectural puzzles, with full user research and an empirical evaluation study.</li>
-            </ul>
-          </div>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Kinopolis Automation Suite | macOS, TypeScript, SQLite, Web APIs (Independent Initiative)</span>
-              <span class="resume-item-date">2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Independently engineered operations dashboard featuring sub-100ms QR ticket validation, dynamic hall seat maps, and offline fallback sync to solve peak-hour cinema bottlenecks.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Technical Skills</h2>
-          <div class="skills-grid">
-            <div><strong>Languages:</strong> Java, C#, Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C/C++ (Basics)</div>
-            <div><strong>Engines &amp; Frameworks:</strong> Unity 3D, React, Next.js, Node.js, Cloudflare Workers / Edge Runtime, Docker, Git/GitHub</div>
-            <div><strong>Methods &amp; Concepts:</strong> Agile Frameworks (Scrum, Kanban, TPSE Team Lead), Software Architecture, CI/CD, UI/UX</div>
-            <div><strong>Spoken Languages:</strong> German (Native), Russian (Native), English (Fluent / C1), French (Intermediate / B1)</div>
-          </div>
-        </section>
-      </div>
-
-      <!-- ================= GERMAN CONTENT ================= -->
-      <div class="lang-de">
-        <!-- Ausbildung -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Ausbildung</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Technische Universität Darmstadt (TU Darmstadt)</span>
-              <span class="resume-item-location">Darmstadt, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>B.Sc. Informatik (Computer Science)</span>
-              <span class="resume-item-date">Okt 2023 – heute</span>
-            </div>
-            <ul class="resume-bullets">
-              <li><strong>Schwerpunkte</strong>: Software Engineering, Verteilte Systeme, Cloud-Architekturen &amp; Telekooperation.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Goethe-Universität Frankfurt am Main</span>
-              <span class="resume-item-location">Frankfurt am Main, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Studium der Informatik</span>
-              <span class="resume-item-date">Okt 2021 – Sep 2023</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Fundierte theoretische Informatik, Algorithmen &amp; Datenstrukturen, Lineare Algebra und Diskrete Mathematik.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Gymnasiale Oberstufe</span>
-              <span class="resume-item-location">Hessen, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Allgemeine Hochschulreife (Abitur)</span>
-              <span class="resume-item-date">Abschluss 2021</span>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">05</span><h2>Technical Skills &amp; Languages</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <div class="cv-card">
+            <div class="skill-group-title">Programming Languages</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">Java</span><span class="skill-pill highlight">TypeScript</span><span class="skill-pill highlight">Python</span><span class="skill-pill highlight">C#</span>
+              <span class="skill-pill">JavaScript</span><span class="skill-pill">SQL</span><span class="skill-pill">HTML5 / CSS3</span><span class="skill-pill">C / C++</span>
             </div>
           </div>
-        </section>
+          <div class="cv-card">
+            <div class="skill-group-title">Frameworks, Cloud &amp; Methods</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">React / Next.js</span><span class="skill-pill highlight">Cloudflare Workers</span><span class="skill-pill highlight">Unity 3D</span>
+              <span class="skill-pill">Node.js</span><span class="skill-pill">Docker</span><span class="skill-pill">Git / CI/CD</span><span class="skill-pill">Agile / Scrum</span>
+            </div>
+          </div>
+          <div class="cv-card">
+            <div class="skill-group-title">Spoken Languages</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">German (Native)</span>
+              <span class="skill-pill highlight">Russian (Native)</span>
+              <span class="skill-pill">English (Fluent / C1)</span>
+              <span class="skill-pill">French (B1)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
 
-        <!-- Berufserfahrung -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Berufserfahrung &amp; Leitung</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Technische Universität Darmstadt</span>
-              <span class="resume-item-location">Darmstadt, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Leitender Tutor &amp; Agile Projektkoordinator (HiWi TPSE)</span>
-              <span class="resume-item-date">Dez 2026 – heute</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Zentrale methodische Leitung im TPSE Software-Engineering-Praktikum; Führung und Mentoring von 15+ studentischen Teamleitern sowie Koordination von 100+ Entwicklern.</li>
+    <!-- ================= DEUTSCH ================= -->
+    <div class="lang-de">
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">01</span><h2>Ausbildung</h2><span class="section-line"></span></div>
+        <div class="cards-stack">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Technische Universität Darmstadt (TU Darmstadt)</div><span class="card-meta">Okt 2023 – heute</span></div>
+            <div class="card-sub"><span class="card-role">B.Sc. Informatik (Computer Science)</span><span class="card-loc">Darmstadt, Deutschland</span></div>
+            <ul class="bullets"><li><strong>Schwerpunkte:</strong> Software Engineering, Verteilte Systeme, Cloud-Architekturen &amp; Telekooperation.</li></ul>
+          </div>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Goethe-Universität Frankfurt am Main</div><span class="card-meta">Okt 2021 – Sep 2023</span></div>
+            <div class="card-sub"><span class="card-role">Studium der Informatik</span><span class="card-loc">Frankfurt am Main, Deutschland</span></div>
+            <ul class="bullets"><li>Fundierte theoretische Informatik, Algorithmen &amp; Datenstrukturen, Lineare Algebra und Diskrete Mathematik.</li></ul>
+          </div>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Gymnasiale Oberstufe</div><span class="card-meta">Abschluss 2021</span></div>
+            <div class="card-sub"><span class="card-role">Allgemeine Hochschulreife (Abitur)</span><span class="card-loc">Hessen, Deutschland</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">02</span><h2>Berufserfahrung &amp; Leitung</h2><span class="section-line"></span></div>
+        <div class="cards-stack">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Technische Universität Darmstadt</div><span class="card-meta">Dez 2026 – heute</span></div>
+            <div class="card-sub"><span class="card-role">Leitender Tutor &amp; Agile Projektkoordinator (HiWi TPSE)</span><span class="card-loc">Darmstadt, Deutschland</span></div>
+            <ul class="bullets">
+              <li>Zentrale methodische Leitung im TPSE Software-Engineering-Praktikum; Mentoring von 15+ studentischen Teamleitern &amp; Koordination von 100+ Entwicklern.</li>
               <li>Moderation von Sprint Plannings, Architektur-Reviews, Retrospektiven sowie Auflösung teamübergreifender Blocker.</li>
             </ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Kinopolis</span>
-              <span class="resume-item-location">Hessen, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Mitarbeiter im Service</span>
-              <span class="resume-item-date">Apr 2026 – heute</span>
-            </div>
-            <ul class="resume-bullets">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Kinopolis</div><span class="card-meta">Apr 2026 – heute</span></div>
+            <div class="card-sub"><span class="card-role">Mitarbeiter im Service</span><span class="card-loc">Hessen, Deutschland</span></div>
+            <ul class="bullets">
               <li>Gästeservice im Kinobetrieb, Einlass- und Ticketkontrolle, Gastronomiebetreuung sowie Kassenorganisation unter Hochbetrieb.</li>
-              <li><strong>Freiwillige Eigeninitiative</strong>: Eigenständige Konzeption und Entwicklung der <em>Kinopolis Automation Suite</em> — macOS Leitstand-Applikation zur Beschleunigung von Saaleinlässen mittels Offline-QR-Scan und Sitzplatz-Synchronisation.</li>
+              <li><strong>Freiwillige Eigeninitiative:</strong> Entwicklung der <em>Kinopolis Automation Suite</em> — macOS-Leitstand mit Offline-QR-Scan (&lt;100 ms) und Sitzplatz-Synchronisation.</li>
             </ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Exinpa</span>
-              <span class="resume-item-location">Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Werkstudent</span>
-              <span class="resume-item-date">Aug 2025 – Jan 2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Aufbereitung didaktischer und akademischer Seminarinhalte an der Schnittstelle von Informatik und Kognitionspsychologie.</li>
-            </ul>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Exinpa</div><span class="card-meta">Aug 2025 – Jan 2026</span></div>
+            <div class="card-sub"><span class="card-role">Werkstudent</span><span class="card-loc">Deutschland</span></div>
+            <ul class="bullets"><li>Aufbereitung didaktischer und akademischer Seminarinhalte an der Schnittstelle von Informatik und Kognitionspsychologie.</li></ul>
           </div>
-
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Einzelhandel &amp; Gastronomie (Aramark, Rewe, dm)</span>
-              <span class="resume-item-location">Frankfurt &amp; Darmstadt, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Mitarbeiter Service, Kasse &amp; Logistik</span>
-              <span class="resume-item-date">Sep 2019 – 2025</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Kundenbetreuung unter Spitzenlast, Kassenführung, Warenlogistik und zielgerichtete Teamarbeit.</li>
-            </ul>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Einzelhandel &amp; Gastronomie (Aramark, Rewe, dm)</div><span class="card-meta">Sep 2019 – 2025</span></div>
+            <div class="card-sub"><span class="card-role">Mitarbeiter Service, Kasse &amp; Logistik</span><span class="card-loc">Frankfurt &amp; Darmstadt</span></div>
+            <ul class="bullets"><li>Kundenbetreuung unter Spitzenlast, Kassenführung, Warenlogistik und zielgerichtete Teamarbeit.</li></ul>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Ehrenamt -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Ehrenamtliches Engagement</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Studierendenwohnheim Darmstadt</span>
-              <span class="resume-item-location">Darmstadt, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Netztutor</span>
-              <span class="resume-item-date">Dez 2026 – heute</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Administration der Wohnheim-Netzwerkinfrastruktur; First-Level-IT-Support, LAN/WLAN-Einrichtung und Netzwerk-Fehleranalyse für über 200 Bewohner.</li>
-            </ul>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">03</span><h2>Ehrenamtliches Engagement</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">Studierendenwohnheim Darmstadt</div><span class="card-meta">Dez 2026 – heute</span></div>
+            <div class="card-sub"><span class="card-role">Netztutor</span><span class="card-loc">Darmstadt, Deutschland</span></div>
+            <p class="card-desc">Administration der Wohnheim-Netzwerkinfrastruktur, First-Level-IT-Support und LAN/WLAN-Fehleranalyse für über 200 Bewohner.</p>
           </div>
+          <div class="cv-card">
+            <div class="card-top"><div class="card-title">SG Bornheim</div><span class="card-meta">Nov 2025 – Mär 2026</span></div>
+            <div class="card-sub"><span class="card-role">Assistenztrainer Turnen</span><span class="card-loc">Frankfurt am Main</span></div>
+            <p class="card-desc">Sportliche Anleitung von Kinder- und Jugendgruppen, motorische Förderung und Gewährleistung höchster Sicherheitsstandards.</p>
+          </div>
+        </div>
+      </section>
 
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">SG Bornheim</span>
-              <span class="resume-item-location">Frankfurt am Main, Deutschland</span>
-            </div>
-            <div class="resume-item-sub">
-              <span>Assistenztrainer Turnen</span>
-              <span class="resume-item-date">Nov 2025 – Mär 2026</span>
-            </div>
-            <ul class="resume-bullets">
-              <li>Sportliche Anleitung von Kinder- und Jugendgruppen, motorische Förderung und Gewährleistung höchster Sicherheitsstandards.</li>
-            </ul>
-          </div>
-        </section>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">04</span><h2>Ausgewählte Projekte</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <a href="/work/kinopolis" class="cv-card">
+            <div class="card-top"><div class="card-title">Kinopolis Automation Suite</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">React · TypeScript · Cloudflare Workers · D1 SQL</span></div>
+            <p class="card-desc">Leitstand-Plattform mit Echtzeit-Saalstatus (8 Säle), Peak-Radar, &lt;100 ms Offline-QR-Check-in (-35 % Prüfzeit) &amp; 1-Klick-Schichtabschluss.</p>
+            <span class="card-link-hint">Projekt ansehen →</span>
+          </a>
+          <a href="/work/architect-of-mind" class="cv-card">
+            <div class="card-top"><div class="card-title">Architect of Mind</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">Unity 3D · C# · Blender · Kognitive Systeme</span></div>
+            <p class="card-desc">Interaktive 3D-Anwendung an der TU Darmstadt: Kognitive Verhaltenstherapie (KVT) als physische Gedankenbrücken-Rätsel mit Nutzerstudie.</p>
+            <span class="card-link-hint">Projekt ansehen →</span>
+          </a>
+          <a href="/work/manipulating-gaze" class="cv-card">
+            <div class="card-top"><div class="card-title">Manipulating Gaze Visualizations</div><span class="card-meta">2026</span></div>
+            <div class="card-sub"><span class="card-role">Mixed Reality · Shared Gaze · HCI-Forschung</span></div>
+            <p class="card-desc">Forschungsdesign zu räumlichen Offsets und Latenzen bei Shared-Gaze-Visualisierungen sowie deren Wirkung auf Vertrauen &amp; Leistung.</p>
+            <span class="card-link-hint">Projekt ansehen →</span>
+          </a>
+        </div>
+      </section>
 
-        <!-- Projekte -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Ausgewählte Projekte</h2>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Architect of Mind | Unity 3D, C#, Blender, Kognitive Systeme</span>
-              <span class="resume-item-date">2026</span>
+      <section class="cv-section">
+        <div class="section-head"><span class="section-num">05</span><h2>Kenntnisse &amp; Sprachen</h2><span class="section-line"></span></div>
+        <div class="cards-grid">
+          <div class="cv-card">
+            <div class="skill-group-title">Programmiersprachen</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">Java</span><span class="skill-pill highlight">TypeScript</span><span class="skill-pill highlight">Python</span><span class="skill-pill highlight">C#</span>
+              <span class="skill-pill">JavaScript</span><span class="skill-pill">SQL</span><span class="skill-pill">HTML5 / CSS3</span><span class="skill-pill">C / C++</span>
             </div>
-            <ul class="resume-bullets">
-              <li>Interaktive 3D-Anwendung an der TU Darmstadt: Kognitive Verhaltenstherapie (KVT) als physische Gedankenbrücken-Rätsel spielbar gemacht, inklusive quantitativer Nutzerstudie.</li>
-            </ul>
           </div>
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">Kinopolis Automation Suite | macOS, TypeScript, SQLite, Web-APIs (Freiwillige Eigeninitiative)</span>
-              <span class="resume-item-date">2026</span>
+          <div class="cv-card">
+            <div class="skill-group-title">Frameworks, Cloud &amp; Methoden</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">React / Next.js</span><span class="skill-pill highlight">Cloudflare Workers</span><span class="skill-pill highlight">Unity 3D</span>
+              <span class="skill-pill">Node.js</span><span class="skill-pill">Docker</span><span class="skill-pill">Git / CI/CD</span><span class="skill-pill">Agile / Scrum</span>
             </div>
-            <ul class="resume-bullets">
-              <li>In freiwilliger Eigeninitiative entwickeltes Leitstand-Tool mit unter 100 ms QR-Validierung, dynamischen Saal-Seat-Maps und latenzfreier Offline-Synchronisation zur Prozessoptimierung im Kinobetrieb.</li>
-            </ul>
           </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="resume-section">
-          <h2 class="resume-section-title">Kenntnisse &amp; Qualifikationen</h2>
-          <div class="skills-grid">
-            <div><strong>Programmiersprachen:</strong> Java, C#, Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C/C++ (Grundkenntnisse)</div>
-            <div><strong>Engines &amp; Frameworks:</strong> Unity 3D, React, Next.js, Node.js, Cloudflare Workers / Edge Runtime, Docker, Git/GitHub</div>
-            <div><strong>Methoden &amp; Konzepte:</strong> Agile Frameworks (Scrum, Kanban, TPSE Teamleitung), Software-Architektur, CI/CD, UI/UX</div>
-            <div><strong>Sprachen:</strong> Deutsch (Muttersprache), Russisch (Muttersprache), Englisch (Fließend / C1), Französisch (B1)</div>
+          <div class="cv-card">
+            <div class="skill-group-title">Sprachen</div>
+            <div class="pill-wrap">
+              <span class="skill-pill highlight">Deutsch (Muttersprache)</span>
+              <span class="skill-pill highlight">Russisch (Muttersprache)</span>
+              <span class="skill-pill">Englisch (Fließend / C1)</span>
+              <span class="skill-pill">Französisch (B1)</span>
+            </div>
           </div>
-        </section>
-      </div>
-
+        </div>
+      </section>
     </div>
   </main>
 
-  <!-- Footer -->
   <footer>
-    <div class="footer-brand">AB* /26</div>
-    <p style="color: rgba(255,255,255,0.6); font-size: 14px;">Software Engineering &amp; Computer Science · TU Darmstadt</p>
+    <div class="footer-brand">AB<span>*</span> /26</div>
+    <span>Software Engineering &amp; Computer Science · TU Darmstadt</span>
     <div class="footer-links">
       <a href="/work">Work</a>
       <a href="/about">About</a>
@@ -908,32 +787,25 @@
       const btnEn = document.getElementById('btn-en');
       const btnDe = document.getElementById('btn-de');
       const primaryBtn = document.getElementById('download-primary-btn');
-
       if (lang === 'en') {
         document.body.classList.add('show-en');
         btnEn.classList.add('active');
         btnDe.classList.remove('active');
-        primaryBtn.href = '../assets/docs/Artjom_Becker_CV_EN.pdf';
+        primaryBtn.href = '/assets/docs/Artjom_Becker_CV_EN.pdf';
         primaryBtn.download = 'Artjom_Becker_CV_EN.pdf';
-        primaryBtn.querySelector('span').textContent = 'Download PDF (EN)';
+        primaryBtn.querySelector('span').textContent = 'Original PDF (EN) ↓';
       } else {
         document.body.classList.remove('show-en');
         btnDe.classList.add('active');
         btnEn.classList.remove('active');
-        primaryBtn.href = '../assets/docs/Artjom_Becker_CV_DE.pdf';
+        primaryBtn.href = '/assets/docs/Artjom_Becker_CV_DE.pdf';
         primaryBtn.download = 'Artjom_Becker_CV_DE.pdf';
-        primaryBtn.querySelector('span').textContent = 'Download PDF (DE)';
+        primaryBtn.querySelector('span').textContent = 'Original PDF (DE) ↓';
       }
     }
-
-    // Auto-detect browser language or query param
-    const urlParams = new URLSearchParams(window.location.search);
-    const langParam = urlParams.get('lang');
-    if (langParam === 'de') {
-      setLang('de');
-    } else if (langParam === 'en') {
-      setLang('en');
-    }
+    const langParam = new URLSearchParams(window.location.search).get('lang');
+    if (langParam === 'de') setLang('de');
+    else if (langParam === 'en') setLang('en');
   </script>
 </body>
 </html>
