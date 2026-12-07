@@ -541,4 +541,164 @@ html.lenis { height: auto; }
     <!-- End of bodyEnd -->
 
 
+<style id="kino-editorial-style">
+  .kino-ed-note {
+    width: 100%;
+    max-width: 1440px;
+    margin: 52px auto 32px auto;
+    padding: 0 clamp(20px, 6vw, 96px);
+    box-sizing: border-box;
+    display: flex;
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .kino-ed-note.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .kino-ed-note.pos-left { justify-content: flex-start; text-align: left; }
+  .kino-ed-note.pos-center { justify-content: center; text-align: center; }
+  .kino-ed-note.pos-right { justify-content: flex-end; text-align: left; }
+  .kino-ed-note.pos-top-offset { justify-content: flex-start; padding-left: clamp(24px, 16vw, 240px); text-align: left; }
+  .kino-ed-note.pos-bottom-offset { justify-content: flex-end; padding-right: clamp(24px, 14vw, 210px); text-align: left; }
+
+  .kino-ed-inner {
+    max-width: 440px;
+    font-family: "Outfit", "Outfit Placeholder", sans-serif;
+  }
+  .kino-ed-kicker {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+    line-height: 1.2em;
+    color: rgb(0, 0, 0);
+    margin: 0 0 12px 0;
+  }
+  .kino-ed-kicker .num {
+    font-weight: 700;
+    color: rgb(254, 60, 1);
+    margin-right: 4px;
+  }
+  .kino-ed-copy {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.45em;
+    color: rgb(0, 0, 0);
+    margin: 0 0 12px 0;
+  }
+  .kino-ed-list {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4em;
+    color: rgb(171, 171, 171);
+    margin: 0;
+  }
+  @media (max-width: 809px) {
+    .kino-ed-note {
+      justify-content: flex-start !important;
+      text-align: left !important;
+      padding: 0 20px !important;
+      margin: 32px auto 20px auto;
+    }
+  }
+</style>
+<script id="kino-editorial-notes">
+(function () {
+  const NOTES = [
+    {
+      pos: "pos-left",
+      num: "(02)",
+      kicker: "Saal-Management & Kapazität",
+      copy: "Live-Saalüberwachung für alle 8 parallel bespielten Kinosäle: Belegung, freie VIP-Logen und Saalsauberkeit auf einen Blick — über 35 % schnellere Prüfzeit pro Saal.",
+      list: "Echtzeit-Status aller 8 Säle · VIP- & Logen-Sync · -35 % Prüfzeit"
+    },
+    {
+      pos: "pos-center",
+      num: "(03)",
+      kicker: "Foyer & Gastronomie-Radar",
+      copy: "Das integrierte Peak-Radar prognostiziert Besucherströme im 15-Minuten-Takt, während die mobile Einlasskontrolle QR-Tickets in unter 100 ms verifiziert — auch offline.",
+      list: "Theken-Peak-Radar · <100 ms QR-Verifikation · 100 % Offline-Cache"
+    },
+    {
+      pos: "pos-right",
+      num: "(04)",
+      kicker: "Zentraler Leitstand & Edge",
+      copy: "Entwickelt in Eigeninitiative auf React, Vite und Cloudflare Workers: Vorstellungstimer, FSK-Jugendschutz und Personalressourcen ohne Medienbrüche steuern.",
+      list: "Responsive React / Vite Leitstand · Cloudflare Workers · FSK-Check"
+    },
+    {
+      pos: "pos-top-offset",
+      num: "(05)",
+      kicker: "Automatisierte Schichtberichte",
+      copy: "Besucherzahlen, Umsätze und Vorfallsprotokolle werden per Knopfdruck zu fertigen Übergabeberichten aggregiert — bis zu 45 Minuten Zeitersparnis pro Schicht.",
+      list: "1-Klick Schicht- & Kassenabschluss · Cloudflare D1 · 45 Min. Ersparnis"
+    },
+    {
+      pos: "pos-bottom-offset",
+      num: "(06)",
+      kicker: "Hochlast & Mitternachtspremieren",
+      copy: "Dezentrale Edge-Architektur und intelligentes Caching halten die Suite selbst bei Blockbuster-Starts und Sonderveranstaltungen absolut latenzfrei.",
+      list: "Zero-Downtime · Multi-Client Team-Sync · Ende-zu-Ende Edge-Sync"
+    }
+  ];
+
+  function createNote(n) {
+    const wrap = document.createElement("div");
+    wrap.className = "kino-ed-note " + n.pos;
+    wrap.innerHTML =
+      '<div class="kino-ed-inner">' +
+        '<p class="kino-ed-kicker"><span class="num">' + n.num + '</span> ' + n.kicker + '</p>' +
+        '<p class="kino-ed-copy">' + n.copy + '</p>' +
+        '<p class="kino-ed-list">' + n.list + '</p>' +
+      '</div>';
+    return wrap;
+  }
+
+  function injectNotes() {
+    const main = document.querySelector(".framer-111u30o") || document.querySelector("#main");
+    if (!main || main.querySelector(".kino-ed-note")) return;
+
+    const mediaBlocks = Array.from(main.children).filter((el) => {
+      const name = el.getAttribute("data-framer-name") || "";
+      return ["1Image", "3Images", "1Video"].includes(name) ||
+             el.querySelector("video, img");
+    });
+
+    // Skip hero (index 0) and footer, distribute notes across media sections
+    const targets = mediaBlocks.slice(1);
+    const step = Math.max(1, Math.floor(targets.length / NOTES.length));
+
+    NOTES.forEach((note, idx) => {
+      const target = targets[Math.min(idx * step, targets.length - 1)];
+      if (target && target.parentNode) {
+        const el = createNote(note);
+        target.parentNode.insertBefore(el, target);
+      }
+    });
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-visible");
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    main.querySelectorAll(".kino-ed-note").forEach((el) => obs.observe(el));
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => setTimeout(injectNotes, 250));
+  } else {
+    setTimeout(injectNotes, 250);
+  }
+  const mo = new MutationObserver(() => {
+    const main = document.querySelector(".framer-111u30o") || document.querySelector("#main");
+    if (main && !main.querySelector(".kino-ed-note")) injectNotes();
+  });
+  mo.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
 </body></html>
