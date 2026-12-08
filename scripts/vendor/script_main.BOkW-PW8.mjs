@@ -283,7 +283,7 @@ e(() => {
       },
       yQH2AVVxR: {
         elements: { jQ6kaiRsU: `indexfooter`, OvzFHffPN: `top`, UhZ2I4ZFk: `workherovideo` },
-        page: I(() => import("./32HlDVUoWklNJ2hP8cNMBceM6HZeWNobADv0fcVpUDo.DWhtAncc.mjs")),
+        page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
         path: `/work/kinopolis`,
       },
       Q1TLs1t8l: {
@@ -303,7 +303,7 @@ e(() => {
       },
       m9lVh9iu2: {
         elements: { KvZUqDoxt: `indexfooter`, uUZyukORT: `top` },
-        page: I(() => import("./32HlDVUoWklNJ2hP8cNMBceM6HZeWNobADv0fcVpUDo.DWhtAncc.mjs")),
+        page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
         path: `/work/tsui-wah-restaurant`,
       },
       f4PIrYHTh: {
