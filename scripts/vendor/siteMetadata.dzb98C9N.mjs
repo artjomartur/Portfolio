@@ -2,9 +2,9 @@ import { t as e } from "./rolldown-runtime.p8eEpTWT.mjs";
 function t(e, t) {
   return {
     description: `Software Developer and Computer Science Student at TU Darmstadt specializing in high-performance web systems, interactive 3D computing, and autonomous AI agents.`,
-    favicon: `https://framerusercontent.com/assets/r80xgKQe4rzVESowmR3KRK64fuE.png`,
+    favicon: `/assets/images/r80xgKQe4rzVESowmR3KRK64fuE.png`,
     robots: `max-image-preview:large`,
-    socialImage: `https://framerusercontent.com/assets/vhqSPVcHliSWwG2SRBnX1fPMV8.png`,
+    socialImage: `/assets/images/projects/kinopolis_story_hero.jpg`,
     title: `Artjom Becker — Software Developer & CS Student`,
   };
 }

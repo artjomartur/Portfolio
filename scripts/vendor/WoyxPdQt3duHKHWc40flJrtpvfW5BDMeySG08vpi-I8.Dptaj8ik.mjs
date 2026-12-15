@@ -118,157 +118,9 @@ var Ie,
       (Ge = (e, t) => (e.layoutDependency ? t.join(`-`) + e.layoutDependency : t.join(`-`))),
       (G = b(
         c(function (e, t) {
-          let n = i(null),
-            r = t ?? n,
-            o = a(),
-            { activeLocale: c, setLocale: ee } = le();
-          de();
-          let { style: d, className: f, layoutId: m, variant: te, WOJWVlmTU: h, ..._ } = We(e),
-            {
-              baseVariant: v,
-              classNames: y,
-              clearLoadingGesture: ie,
-              gestureHandlers: b,
-              gestureVariant: x,
-              isLoading: ae,
-              setGestureState: C,
-              setVariant: oe,
-              variants: w,
-            } = se({
-              defaultVariant: `zr8UYz7r9`,
-              enabledGestures: Le,
-              ref: r,
-              variant: te,
-              variantClassNames: ze,
-            }),
-            T = Ge(e, w),
-            { activeVariantCallback: E, delay: ce } = pe(v),
-            ue = E(async (...e) => {
-              if ((C({ isPressed: !1 }), h && (await h(...e)) === !1)) return !1;
-            }),
-            D = g(Re);
-          return s(ne, {
-            id: m ?? o,
-            children: s(Ue, {
-              animate: w,
-              initial: !1,
-              children: s(He, {
-                value: Be,
-                children: u(p.div, {
-                  ..._,
-                  ...b,
-                  className: g(D, `framer-erwxpp`, f, y),
-                  "data-framer-name": `Variant 1`,
-                  "data-highlight": !0,
-                  layoutDependency: T,
-                  layoutId: `zr8UYz7r9`,
-                  onTap: ue,
-                  ref: r,
-                  style: {
-                    borderBottomLeftRadius: 20,
-                    borderBottomRightRadius: 20,
-                    borderTopLeftRadius: 20,
-                    borderTopRightRadius: 20,
-                    ...d,
-                  },
-                  variants: {
-                    "zr8UYz7r9-hover": {
-                      borderBottomLeftRadius: 15,
-                      borderBottomRightRadius: 15,
-                      borderTopLeftRadius: 15,
-                      borderTopRightRadius: 15,
-                    },
-                  },
-                  ...Fe({ "zr8UYz7r9-hover": { "data-framer-name": void 0 } }, v, x),
-                  children: [
-                    s(A, {
-                      children: s(re, {
-                        className: `framer-b7jnyn-container`,
-                        isAuthoredByUser: !0,
-                        isModuleExternal: !0,
-                        layoutDependency: T,
-                        layoutId: `gNxUTS3eS-container`,
-                        nodeId: `gNxUTS3eS`,
-                        rendersWithMotion: !0,
-                        scopeId: `LFofDRicF`,
-                        style: { filter: `blur(8px)`, WebkitFilter: `blur(8px)` },
-                        variants: {
-                          "zr8UYz7r9-hover": { filter: `blur(0px)`, WebkitFilter: `blur(0px)` },
-                        },
-                        children: s(W, {
-                          backgroundColor: `rgba(0, 0, 0, 0)`,
-                          borderRadius: 0,
-                          bottomLeftRadius: 0,
-                          bottomRightRadius: 0,
-                          controls: !1,
-                          height: `100%`,
-                          id: `gNxUTS3eS`,
-                          isMixedBorderRadius: !1,
-                          layoutId: `gNxUTS3eS`,
-                          loop: !0,
-                          muted: !0,
-                          objectFit: `cover`,
-                          playing: !0,
-                          poster: `../../assets/images/US6f86kKjABlKtH9YxRhBJVpOwQ.png`,
-                          posterEnabled: !0,
-                          srcType: `URL`,
-                          srcUrl: `../../assets/videos/main-9858c8.mp4`,
-                          startTime: 0,
-                          style: { height: `100%`, width: `100%` },
-                          topLeftRadius: 0,
-                          topRightRadius: 0,
-                          volume: 25,
-                          width: `100%`,
-                        }),
-                      }),
-                    }),
-                    s(S, {
-                      __fromCanvasComponent: !0,
-                      children: s(l, {
-                        children: s(p.p, {
-                          dir: `auto`,
-                          style: {
-                            "--font-selector": `RlM7T3V0Zml0LWJvbGQ=`,
-                            "--framer-font-family": `"Outfit", "Outfit Placeholder", sans-serif`,
-                            "--framer-font-size": `14px`,
-                            "--framer-font-weight": `700`,
-                            "--framer-line-height": `1em`,
-                            "--framer-text-alignment": `center`,
-                            "--framer-text-color": `var(--extracted-r6o4lv, var(--token-9811e40b-3ed8-4237-98e5-61535bb22d2f, rgb(255, 255, 255)))`,
-                          },
-                          children: `▶`,
-                        }),
-                      }),
-                      className: `framer-b0mc3d`,
-                      fonts: [`FS;Outfit-bold`],
-                      layoutDependency: T,
-                      layoutId: `w5Y3GkAUg`,
-                      style: {
-                        "--extracted-r6o4lv": `var(--token-9811e40b-3ed8-4237-98e5-61535bb22d2f, rgb(255, 255, 255))`,
-                        "--framer-link-text-color": `rgb(0, 153, 255)`,
-                        "--framer-link-text-decoration": `underline`,
-                        opacity: 1,
-                      },
-                      variants: { "zr8UYz7r9-hover": { opacity: 0 } },
-                      verticalAlignment: `top`,
-                      withExternalLayout: !0,
-                      ...Fe({ "zr8UYz7r9-hover": { transformTemplate: Ve } }, v, x),
-                    }),
-                  ],
-                }),
-              }),
-            }),
-          });
+          return null;
         }),
-        [
-          `@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }`,
-          `.framer-Juu9S.framer-1w6zrdw, .framer-Juu9S .framer-1w6zrdw { display: block; }`,
-          `.framer-Juu9S.framer-erwxpp { align-content: center; align-items: center; cursor: pointer; display: flex; flex-direction: row; flex-wrap: nowrap; gap: 10px; height: 50px; justify-content: center; overflow: var(--overflow-clip-fallback, clip); padding: 0px; position: relative; width: 50px; will-change: var(--framer-will-change-override, transform); }`,
-          `.framer-Juu9S .framer-b7jnyn-container { flex: 1 0 0px; height: 100%; position: relative; width: 1px; }`,
-          `.framer-Juu9S .framer-b0mc3d { flex: none; height: auto; mix-blend-mode: difference; position: absolute; right: 17px; top: 18px; white-space: pre; width: auto; z-index: 1; }`,
-          `.framer-Juu9S.framer-v-erwxpp.hover.framer-erwxpp { height: 109px; width: 181px; }`,
-          `.framer-Juu9S.framer-v-erwxpp.hover .framer-b0mc3d { left: 52%; right: unset; top: 52%; }`,
-        ],
+        [],
         `framer-Juu9S`
       )),
       (K = G),
@@ -604,149 +456,6 @@ e(() => {
                         }),
                       }),
                     }),
-                    s(wt, {
-                      dismissWithEsc: !0,
-                      children: (e) =>
-                        s(f, {
-                          children: s(E, {
-                            breakpoint: T,
-                            overrides: { VEtW6bOPL: { width: `50px`, y: 942 } },
-                            children: s(A, {
-                              height: 50,
-                              y: 936,
-                              children: u(D, {
-                                className: `framer-1i9inng-container`,
-                                id: `1i9inng`,
-                                layout: F,
-                                layoutScroll: !0,
-                                nodeId: `TqECIz1Sw`,
-                                scopeId: `vjUZoXgWM`,
-                                children: [
-                                  s(E, {
-                                    breakpoint: T,
-                                    overrides: { VEtW6bOPL: { style: { width: `100%` } } },
-                                    children: s(K, {
-                                      height: `100%`,
-                                      id: `TqECIz1Sw`,
-                                      layoutId: `TqECIz1Sw`,
-                                      width: `100%`,
-                                      WOJWVlmTU: j({ overlay: e }),
-                                    }),
-                                  }),
-                                  s(te, {
-                                    children:
-                                      e.visible &&
-                                      s(f, {
-                                        children: ee(
-                                          s(oe, {
-                                            triggerId: `1i9inng`,
-                                            children: u(he, {
-                                              children: [
-                                                s(
-                                                  p.div,
-                                                  {
-                                                    animate: {
-                                                      opacity: 1,
-                                                      transition: {
-                                                        delay: 0,
-                                                        duration: 0,
-                                                        ease: [0.5, 0, 0.88, 0.77],
-                                                        type: `tween`,
-                                                      },
-                                                    },
-                                                    className: g(N, `framer-19m040o`),
-                                                    "data-framer-portal-id": `1i9inng`,
-                                                    exit: {
-                                                      opacity: 0,
-                                                      transition: {
-                                                        delay: 0,
-                                                        duration: 0,
-                                                        ease: [0.12, 0.23, 0.5, 1],
-                                                        type: `tween`,
-                                                      },
-                                                    },
-                                                    initial: { opacity: 0 },
-                                                    onTap: () => e.hide(),
-                                                  },
-                                                  `WsJsUVy1_`
-                                                ),
-                                                u(p.div, {
-                                                  animate: ht,
-                                                  className: g(N, `framer-1xsr6bn`),
-                                                  "data-framer-portal-id": `1i9inng`,
-                                                  exit: mt,
-                                                  initial: Y,
-                                                  children: [
-                                                    s(A, {
-                                                      children: s(D, {
-                                                        animate: _t,
-                                                        className: `framer-12s8260-container`,
-                                                        exit: gt,
-                                                        inComponentSlot: !0,
-                                                        initial: vt,
-                                                        isAuthoredByUser: !0,
-                                                        isModuleExternal: !0,
-                                                        nodeId: `csQkhON96`,
-                                                        rendersWithMotion: !0,
-                                                        scopeId: `vjUZoXgWM`,
-                                                        children: s(W, {
-                                                          backgroundColor: `var(--token-e5a511bf-849c-4ac6-b942-175c537ace13, rgb(224, 224, 224))`,
-                                                          borderRadius: 25,
-                                                          bottomLeftRadius: 25,
-                                                          bottomRightRadius: 25,
-                                                          controls: !0,
-                                                          height: `100%`,
-                                                          id: `csQkhON96`,
-                                                          isMixedBorderRadius: !1,
-                                                          layoutId: `csQkhON96`,
-                                                          loop: !1,
-                                                          muted: !1,
-                                                          objectFit: `cover`,
-                                                          playing: !0,
-                                                          posterEnabled: !0,
-                                                          srcType: `URL`,
-                                                          srcUrl: `https://video.gumlet.io/69a9abbd06a15537d02701a5/69cb86457a8212fa5fec9764/main.mp4`,
-                                                          startTime: 0,
-                                                          style: { height: `100%`, width: `100%` },
-                                                          topLeftRadius: 25,
-                                                          topRightRadius: 25,
-                                                          volume: 25,
-                                                          width: `100%`,
-                                                        }),
-                                                      }),
-                                                    }),
-                                                    s(p.div, {
-                                                      animate: xt,
-                                                      className: `framer-nqrupm`,
-                                                      "data-framer-name": `CloseB`,
-                                                      exit: yt,
-                                                      initial: Y,
-                                                      onTap: M({ overlay: e }),
-                                                      whileHover: bt,
-                                                      children: s(ye, {
-                                                        animated: !1,
-                                                        className: `framer-1p6p9f4`,
-                                                        CRY1Fpez4: !0,
-                                                        layoutId: `heWp5WHyn`,
-                                                        transformTemplate: St,
-                                                        vet7gqNu_: !0,
-                                                      }),
-                                                    }),
-                                                  ],
-                                                }),
-                                              ],
-                                            }),
-                                          }),
-                                          Ct()
-                                        ),
-                                      }),
-                                  }),
-                                ],
-                              }),
-                            }),
-                          }),
-                        }),
-                    }),
                     s(E, {
                       breakpoint: T,
                       overrides: { VEtW6bOPL: { height: 50, y: 950 } },
@@ -792,93 +501,23 @@ e(() => {
                         }),
                       }),
                     }),
-                    s(et, {
-                      __framer__spring: {
-                        bounce: 0.2,
-                        damping: 60,
-                        delay: 0,
-                        duration: 1,
-                        durationBasedSpring: !0,
-                        ease: [0.44, 0, 0.56, 1],
-                        mass: 1,
-                        stagger: 0,
-                        stiffness: 500,
-                        type: `spring`,
-                      },
-                      __framer__styleTransformEffectEnabled: !0,
-                      __framer__transformTargets: [
-                        {
-                          target: {
-                            opacity: 1,
-                            rotate: 0,
-                            rotateX: 0,
-                            rotateY: 0,
-                            scale: 1,
-                            skewX: 0,
-                            skewY: 0,
-                            x: 0,
-                            y: 0,
-                          },
-                        },
-                        {
-                          ref: L,
-                          target: {
-                            opacity: 1,
-                            rotate: 0,
-                            rotateX: 0,
-                            rotateY: 0,
-                            scale: 0.3,
-                            skewX: 0,
-                            skewY: 0,
-                            x: 0,
-                            y: 0,
-                          },
-                        },
-                      ],
-                      __framer__transformTrigger: `onScrollTarget`,
-                      __framer__transformViewportThreshold: 1,
-                      __perspectiveFX: !1,
-                      __targetOpacity: 1,
+                    s(`div`, {
                       className: `framer-1fwumxj`,
                       "data-framer-name": `WorkHero`,
                       id: R,
-                      layout: F,
                       ref: _e,
-                      children: s(A, {
-                        children: s(D, {
-                          className: `framer-lzkkxu-container`,
-                          isAuthoredByUser: !0,
-                          isModuleExternal: !0,
-                          nodeId: `T1q56Frrk`,
-                          rendersWithMotion: !0,
-                          scopeId: `vjUZoXgWM`,
-                          children: s($e, {
-                            backgroundColor: `rgba(0, 0, 0, 0)`,
-                            borderRadius: 0,
-                            bottomLeftRadius: 0,
-                            bottomRightRadius: 0,
-                            controls: !1,
-                            height: `100%`,
-                            id: `T1q56Frrk`,
-                            isMixedBorderRadius: !1,
-                            layoutId: `T1q56Frrk`,
-                            loop: !0,
-                            muted: !0,
-                            objectFit: `contain`,
-                            playing: !1,
-                            poster: `../../assets/images/COivtL0GjK00DOklUaFQfYPaI.jpg`,
-                            posterEnabled: !0,
-                            srcFile: `https://framerusercontent.com/assets/95UcR5Ihl3uBTlIyXVZe9MtbVLA.webm`,
-                            srcType: `URL`,
-                            srcUrl: `../../assets/videos/main-4b0650.mp4`,
-                            startTime: 0,
-                            style: { height: `100%`, width: `100%` },
-                            topLeftRadius: 0,
-                            topRightRadius: 0,
-                            volume: 25,
-                            width: `100%`,
-                          }),
-                        }),
+                      style: { height: `auto`, aspectRatio: `auto`, padding: `120px 100px 48px 100px`, alignItems: `flex-start` },
+                      children: s(`h1`, {
+                        style: {
+                          fontFamily: `"Outfit", sans-serif`,
+                          fontSize: `clamp(42px, 6vw, 88px)`,
+                          fontWeight: 700,
+                          letterSpacing: `-0.04em`,
+                          lineHeight: 0.96,
+                          color: `#000000`,
+                          margin: 0,
+                        },
+                        children: `selected work`,
                       }),
                     }),
                     u(p.div, {
@@ -987,9 +626,9 @@ Cloudflare D1 & Vite`,
                         }),
                         s(P, {
                           links: [
-                            { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
-                            { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
-                            { href: { webPageId: `f4PIrYHTh` }, implicitPathVariables: void 0 },
+                            { href: `/work/architect-of-mind`, implicitPathVariables: void 0 },
+                            { href: `/work/architect-of-mind`, implicitPathVariables: void 0 },
+                            { href: `/work/architect-of-mind`, implicitPathVariables: void 0 },
                           ],
                           children: (e) =>
                             s(A, {
@@ -1021,15 +660,73 @@ Cloudflare D1 & Vite`,
                                       ``
                                     ),
                                     layoutId: `igqb9duw6`,
-                                    LgdGA4U0Z: `WebGL & Three.js
+                                    LgdGA4U0Z: `Unity 3D & C#
 Serious Game Engine
-Procedural Shaders
-Psychological Tasks`,
+Custom GLSL Shaders
+Cognitive Restructuring`,
                                     style: { maxWidth: `100%`, width: `100%` },
                                     variant: q(`eUYo2gsWO`),
                                     width: `100%`,
                                     y4zHDIvQS: e[0],
                                     Zsl7YX1CQ: `Architect of Mind`,
+                                  }),
+                                }),
+                              }),
+                            }),
+                        }),
+                        s(`div`, {
+                          className: `framer-6ywb3j`,
+                          "data-framer-name": `DividerLine`,
+                          children: s(`div`, {
+                            className: `framer-g2lcat`,
+                            "data-framer-name": `Bottom Line`,
+                          }),
+                        }),
+                        s(P, {
+                          links: [
+                            { href: `/work/shared-gaze`, implicitPathVariables: void 0 },
+                            { href: `/work/shared-gaze`, implicitPathVariables: void 0 },
+                            { href: `/work/shared-gaze`, implicitPathVariables: void 0 },
+                          ],
+                          children: (e) =>
+                            s(A, {
+                              height: 405,
+                              width: `min(${v?.width || `100vw`}, 1500px)`,
+                              children: s(D, {
+                                className: `framer-1lkb6pq-container`,
+                                "data-framer-cursor": `1bsa85u`,
+                                nodeId: `sharedgaze01`,
+                                scopeId: `vjUZoXgWM`,
+                                children: s(E, {
+                                  breakpoint: T,
+                                  overrides: {
+                                    cYTuptfoX: { variant: q(`QHpQrO7Yv`), y4zHDIvQS: e[1] },
+                                    VEtW6bOPL: { variant: q(`C2qNZZEgm`), y4zHDIvQS: e[2] },
+                                  },
+                                  children: s(I, {
+                                    a4Op4GMGU: `TU Darmstadt · Mixed Reality HCI`,
+                                    d90GarC1x: !1,
+                                    height: `100%`,
+                                    id: `sharedgaze01`,
+                                    K46KcvR9i: Q(
+                                      {
+                                        pixelHeight: 768,
+                                        pixelWidth: 1376,
+                                        src: `../../assets/images/projects/gaze_hero.jpg`,
+                                        srcSet: `../../assets/images/projects/gaze_hero.jpg 512w,../../assets/images/projects/gaze_hero.jpg 1024w,../../assets/images/projects/gaze_hero.jpg 1376w`,
+                                      },
+                                      ``
+                                    ),
+                                    layoutId: `sharedgaze01`,
+                                    LgdGA4U0Z: `Shared Gaze & Trust
+Spatial Offsets & Lags
+Detection Thresholds
+Mixed Experimental Design`,
+                                    style: { maxWidth: `100%`, width: `100%` },
+                                    variant: q(`eUYo2gsWO`),
+                                    width: `100%`,
+                                    y4zHDIvQS: e[0],
+                                    Zsl7YX1CQ: `Shared Gaze`,
                                   }),
                                 }),
                               }),

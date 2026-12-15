@@ -227,55 +227,24 @@ e(() => {
                       className: `framer-1ms942e`,
                       "data-framer-name": `404Hero`,
                       layout: O,
-                      children: a(_, {
-                        breakpoint: w,
-                        overrides: {
-                          iA6cXD4DC: {
-                            background: {
-                              alt: ``,
-                              fit: `fit`,
-                              intrinsicHeight: 1364,
-                              intrinsicWidth: 2424,
-                              pixelHeight: 1364,
-                              pixelWidth: 2424,
-                              positionX: `center`,
-                              positionY: `center`,
-                              sizes: `calc(min(${m?.width || `100vw`}, 1480px) * 0.65)`,
-                              src: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364`,
-                              srcSet: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=512&width=2424&height=1364 512w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=1024&width=2424&height=1364 1024w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=2048&width=2424&height=1364 2048w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364 2424w`,
-                            },
-                          },
-                          qFgM8yKpz: {
-                            background: {
-                              alt: ``,
-                              fit: `fit`,
-                              intrinsicHeight: 1364,
-                              intrinsicWidth: 2424,
-                              pixelHeight: 1364,
-                              pixelWidth: 2424,
-                              positionX: `center`,
-                              positionY: `center`,
-                              sizes: `calc(min(${m?.width || `100vw`}, 1480px) * 0.65)`,
-                              src: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364`,
-                              srcSet: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=512&width=2424&height=1364 512w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=1024&width=2424&height=1364 1024w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=2048&width=2424&height=1364 2048w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364 2424w`,
-                            },
-                          },
+                      children: a(`div`, {
+                        style: {
+                          textAlign: `center`,
+                          fontFamily: `"Outfit", sans-serif`,
+                          color: `#111`,
+                          padding: `40px 24px`,
                         },
-                        children: a(fe, {
-                          background: {
-                            alt: ``,
-                            fit: `fit`,
-                            intrinsicHeight: 1364,
-                            intrinsicWidth: 2424,
-                            pixelHeight: 1364,
-                            pixelWidth: 2424,
-                            positionX: `center`,
-                            positionY: `center`,
-                            sizes: `calc(min(${m?.width || `100vw`}, 1480px) / 2)`,
-                            src: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364`,
-                            srcSet: `https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=512&width=2424&height=1364 512w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=1024&width=2424&height=1364 1024w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?scale-down-to=2048&width=2424&height=1364 2048w,https://framerusercontent.com/images/ENFwC2uuPiB2fjgLOvEFN1I5XI.png?width=2424&height=1364 2424w`,
-                          },
-                          className: `framer-1ubpc6u`,
+                        children: s(te, {
+                          children: [
+                            a(`h1`, {
+                              style: { fontSize: `clamp(72px, 16vw, 180px)`, fontWeight: 800, lineHeight: 0.9, letterSpacing: `-0.04em`, margin: 0 },
+                              children: `404`,
+                            }),
+                            a(`p`, {
+                              style: { fontSize: `18px`, color: `#666`, marginTop: `16px` },
+                              children: `Page not found.`,
+                            }),
+                          ],
                         }),
                       }),
                     }),

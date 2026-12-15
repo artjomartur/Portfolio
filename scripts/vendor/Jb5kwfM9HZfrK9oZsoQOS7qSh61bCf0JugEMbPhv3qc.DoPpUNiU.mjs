@@ -849,7 +849,7 @@ e(() => {
                                   pixelHeight: 1080,
                                   pixelWidth: 1920,
                                   src: `../../assets/images/projects/kinopolis_story_shiftreport.jpg`,
-                                  srcSet: `https://framerusercontent.com/images/IX61JWPLJGJF2z2hFTcw0o6ug.png?scale-down-to=512&width=1920&height=1080 512w,https://framerusercontent.com/images/IX61JWPLJGJF2z2hFTcw0o6ug.png?scale-down-to=1024&width=1920&height=1080 1024w,../../assets/images/projects/kinopolis_story_shiftreport.jpg 1920w`,
+                                  srcSet: `../../assets/images/projects/kinopolis_story_shiftreport.jpg 1920w`,
                                 },
                                 ``
                               ),
@@ -1379,7 +1379,7 @@ e(() => {
                                           className: `framer-styles-preset-5lkxto`,
                                           "data-styles-preset": `ZtAm2QBrM`,
                                           dir: `auto`,
-                                          children: `Peak-Radar is a digital tour guide that looks like a living, breathing scribble. It will morph into a smiley face, a waving hand, or a question mark depending on the mood.`,
+                                          children: `Das Peak-Radar erkennt Einlasswellen 20 Minuten im Voraus, korreliert Vorverkaufsdaten mit dem Live-Kassenaufkommen und warnt die Theke automatisch vor Stoßzeiten.`,
                                         }),
                                       }),
                                     },
@@ -1391,7 +1391,7 @@ e(() => {
                                         className: `framer-styles-preset-15rjf4m`,
                                         "data-styles-preset": `sMbK3rYy6`,
                                         dir: `auto`,
-                                        children: `Peak-Radar is a digital tour guide that looks like a living, breathing scribble. It will morph into a smiley face, a waving hand, or a question mark depending on the mood.`,
+                                        children: `Das Peak-Radar erkennt Einlasswellen 20 Minuten im Voraus, korreliert Vorverkaufsdaten mit dem Live-Kassenaufkommen und warnt die Theke automatisch vor Stoßzeiten.`,
                                       }),
                                     }),
                                     className: `framer-1higq41`,
@@ -2138,7 +2138,7 @@ e(() => {
                                   "--framer-text-transform": `capitalize`,
                                 },
                                 children: [
-                                  `So… How do you `,
+                                  `Wie vernetzt man `,
                                   a(`span`, {
                                     style: {
                                       "--font-selector": `R0Y7RUIgR2FyYW1vbmQtNjAwaXRhbGlj`,
@@ -2147,9 +2147,9 @@ e(() => {
                                       "--framer-font-weight": `600`,
                                       "--framer-text-color": `var(--token-6dd97a80-06a4-424e-8458-6dd5b2a6be08, rgb(139, 194, 0))`,
                                     },
-                                    children: `elevate`,
+                                    children: `8 Kinosäle`,
                                   }),
-                                  ` a space without redesigning its past?`,
+                                  ` in Echtzeit ohne Ausfälle?`,
                                 ],
                               }),
                             }),
@@ -2169,7 +2169,7 @@ e(() => {
                                   "--framer-text-transform": `capitalize`,
                                 },
                                 children: [
-                                  `So… How do you `,
+                                  `Wie vernetzt man `,
                                   a(`span`, {
                                     style: {
                                       "--font-selector": `R0Y7RUIgR2FyYW1vbmQtNjAwaXRhbGlj`,
@@ -2178,9 +2178,9 @@ e(() => {
                                       "--framer-font-weight": `600`,
                                       "--framer-text-color": `var(--token-6dd97a80-06a4-424e-8458-6dd5b2a6be08, rgb(139, 194, 0))`,
                                     },
-                                    children: `elevate`,
+                                    children: `8 Kinosäle`,
                                   }),
-                                  ` a space without redesigning its past?`,
+                                  ` in Echtzeit ohne Ausfälle?`,
                                 ],
                               }),
                             }),
@@ -2202,7 +2202,7 @@ e(() => {
                                 "--framer-text-transform": `capitalize`,
                               },
                               children: [
-                                `So… How do you `,
+                                `Wie vernetzt man `,
                                 a(`span`, {
                                   style: {
                                     "--font-selector": `R0Y7RUIgR2FyYW1vbmQtNjAwaXRhbGlj`,
@@ -2211,9 +2211,9 @@ e(() => {
                                     "--framer-font-weight": `600`,
                                     "--framer-text-color": `var(--token-6dd97a80-06a4-424e-8458-6dd5b2a6be08, rgb(139, 194, 0))`,
                                   },
-                                  children: `elevate`,
+                                  children: `8 Kinosäle`,
                                 }),
-                                ` a space without redesigning its past?`,
+                                ` in Echtzeit ohne Ausfälle?`,
                               ],
                             }),
                           }),
@@ -2308,7 +2308,7 @@ e(() => {
                                   pixelHeight: 731,
                                   pixelWidth: 1300,
                                   src: `../../assets/images/projects/kinopolis_story_shiftreport.jpg`,
-                                  srcSet: `https://framerusercontent.com/images/tZFi3C7XGDt2rTGsEGTdtgVhz0c.png?scale-down-to=512&width=1300&height=731 512w,https://framerusercontent.com/images/tZFi3C7XGDt2rTGsEGTdtgVhz0c.png?scale-down-to=1024&width=1300&height=731 1024w,../../assets/images/projects/kinopolis_story_shiftreport.jpg 1300w`,
+                                  srcSet: `../../assets/images/projects/kinopolis_story_shiftreport.jpg 1300w`,
                                 },
                                 ``
                               ),
@@ -2623,7 +2623,7 @@ e(() => {
                                   className: `framer-styles-preset-5lkxto`,
                                   "data-styles-preset": `ZtAm2QBrM`,
                                   dir: `auto`,
-                                  children: `To keep everyone safe and unbruised, I designed the navigation to be stationary. Users can look around and lean in to take in the details of each room, but to move between spaces, they “teleport.” This keeps immersion high and physical risk at zero.`,
+                                  children: `Jede Statusänderung – vom Saal-Check über FSK-Freigaben bis zum Kassenstand – synchronisiert sich per Edge-Sync konfliktfrei auf alle Geräte im Haus, auch bei kurzzeitigen WLAN-Unterbrechungen.`,
                                 }),
                               }),
                               className: `framer-18urf13`,
@@ -2875,7 +2875,7 @@ e(() => {
                                 className: `framer-styles-preset-5lkxto`,
                                 "data-styles-preset": `ZtAm2QBrM`,
                                 dir: `auto`,
-                                children: `Players can explore touchpoints, unlock stories, complete challenges, and collect digital badges. Completing the digital collection unlocked exclusive physical merchandise from Kinopolis, bridging the gap between screen and reality.`,
+                                children: `Von der ersten Spielzeit-Abfrage bis zum finalen 1-Klick-Schichtbericht laufen alle Module nahtlos ineinander – entwickelt aus der Praxis für ruhige Abläufe im Kinobetrieb.`,
                               }),
                             }),
                             className: `framer-1dg9w1f`,
@@ -3041,18 +3041,18 @@ e(() => {
                                     "--framer-text-color": `var(--token-01c07c7e-a9ae-45ca-a79a-cc49e2fa5e89, rgb(171, 171, 171))`,
                                   },
                                   children: [
-                                    `This project became proof of what a generalist approach can do, bridging constraints with storytelling. `,
+                                    `Dieses Projekt zeigt, wie aus realen Abläufen im Service ein robustes Software-Produkt entsteht. `,
                                     s(`span`, {
                                       style: {
                                         "--framer-text-color": `var(--token-2d91bfb1-1bb0-467e-bf37-8ef020f4f815, rgb(0, 0, 0))`,
                                       },
                                       children: [
-                                        `The goal was not just to create something visually engaging, but to express `,
-                                        a(`em`, { children: `why` }),
-                                        ` the experience exists and what it should communicate.`,
+                                        `Das Ziel war nicht nur ein Dashboard, sondern `,
+                                        a(`em`, { children: `spürbare` }),
+                                        ` Entlastung im laufenden Betrieb.`,
                                       ],
                                     }),
-                                    ` By leading everything from art direction and 3D lighting to narrative and game mechanics, I ensured the Always Day 1 philosophy wasn’t just a slogan, but an experience people can see, feel, and navigate.`,
+                                    ` Von der Serverless-Architektur mit Cloudflare Workers und D1 bis zur intuitiven Oberfläche entstand eine stabile Echtzeit-Suite für den täglichen Einsatz.`,
                                   ],
                                 }),
                               }),
@@ -3071,18 +3071,18 @@ e(() => {
                                     "--framer-text-color": `var(--token-01c07c7e-a9ae-45ca-a79a-cc49e2fa5e89, rgb(171, 171, 171))`,
                                   },
                                   children: [
-                                    `This project became proof of what a generalist approach can do, bridging constraints with storytelling. `,
+                                    `Dieses Projekt zeigt, wie aus realen Abläufen im Service ein robustes Software-Produkt entsteht. `,
                                     s(`span`, {
                                       style: {
                                         "--framer-text-color": `var(--token-2d91bfb1-1bb0-467e-bf37-8ef020f4f815, rgb(0, 0, 0))`,
                                       },
                                       children: [
-                                        `The goal was not just to create something visually engaging, but to express `,
-                                        a(`em`, { children: `why` }),
-                                        ` the experience exists and what it should communicate.`,
+                                        `Das Ziel war nicht nur ein Dashboard, sondern `,
+                                        a(`em`, { children: `spürbare` }),
+                                        ` Entlastung im laufenden Betrieb.`,
                                       ],
                                     }),
-                                    ` By leading everything from art direction and 3D lighting to narrative and game mechanics, I ensured the Always Day 1 philosophy wasn’t just a slogan, but an experience people can see, feel, and navigate.`,
+                                    ` Von der Serverless-Architektur mit Cloudflare Workers und D1 bis zur intuitiven Oberfläche entstand eine stabile Echtzeit-Suite für den täglichen Einsatz.`,
                                   ],
                                 }),
                               }),
@@ -3103,18 +3103,18 @@ e(() => {
                                   "--framer-text-color": `var(--token-01c07c7e-a9ae-45ca-a79a-cc49e2fa5e89, rgb(171, 171, 171))`,
                                 },
                                 children: [
-                                  `This project became proof of what a generalist approach can do, bridging constraints with storytelling. `,
+                                  `Dieses Projekt zeigt, wie aus realen Abläufen im Service ein robustes Software-Produkt entsteht. `,
                                   s(`span`, {
                                     style: {
                                       "--framer-text-color": `var(--token-2d91bfb1-1bb0-467e-bf37-8ef020f4f815, rgb(0, 0, 0))`,
                                     },
                                     children: [
-                                      `The goal was not just to create something visually engaging, but to express `,
-                                      a(`em`, { children: `why` }),
-                                      ` the experience exists and what it should communicate.`,
+                                      `Das Ziel war nicht nur ein Dashboard, sondern `,
+                                      a(`em`, { children: `spürbare` }),
+                                      ` Entlastung im laufenden Betrieb.`,
                                     ],
                                   }),
-                                  ` By leading everything from art direction and 3D lighting to narrative and game mechanics, I ensured the Always Day 1 philosophy wasn’t just a slogan, but an experience people can see, feel, and navigate.`,
+                                  ` Von der Serverless-Architektur mit Cloudflare Workers und D1 bis zur intuitiven Oberfläche entstand eine stabile Echtzeit-Suite für den täglichen Einsatz.`,
                                 ],
                               }),
                             }),

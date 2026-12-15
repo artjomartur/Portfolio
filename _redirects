@@ -1,9 +1,6 @@
+# Own project route redirects
 /work/kinopolis /case-study/cs-kinopolis 301
 /work/kinopolis/ /case-study/cs-kinopolis 301
-/work/jinqiu-jiayuan-by-bytedance /case-study/cs-kinopolis 301
-/work/jinqiu-jiayuan-by-bytedance/ /case-study/cs-kinopolis 301
-/case-study/cs-jinqiu-jiayuan-by-bytedance /case-study/cs-kinopolis 301
-/case-study/cs-jinqiu-jiayuan-by-bytedance/ /case-study/cs-kinopolis 301
 /work/case-study/cs-kinopolis /case-study/cs-kinopolis 301
 /work/case-study/cs-kinopolis/ /case-study/cs-kinopolis 301
 /work/case-study/cs-architect-of-mind /work/architect-of-mind 301
@@ -12,25 +9,8 @@
 /case-study/cs-architect-of-mind/ /work/architect-of-mind 301
 /shared-gaze /work/shared-gaze 301
 /shared-gaze/ /work/shared-gaze 301
-/work/skinstock /work 301
-/work/skinstock/ /work 301
-/work/lky100 /work/architect-of-mind 301
-/work/lky100/ /work/architect-of-mind 301
-/work/jumbo-signatures /work/architect-of-mind 301
-/work/jumbo-signatures/ /work/architect-of-mind 301
-/about/work/jumbo-signatures /work/architect-of-mind 301
-/about/work/jumbo-signatures/ /work/architect-of-mind 301
-/subpages/work_jumbo-signatures.html /work/architect-of-mind 301
-/subpages/work_jumbo-signatures /work/architect-of-mind 301
-/work_jumbo-signatures.html /work/architect-of-mind 301
-/work_jumbo-signatures /work/architect-of-mind 301
-
-# Clean Routing for nested /about/work paths
-/about/work/kinopolis /work/kinopolis 301
-/about/work/architect-of-mind /work/architect-of-mind 301
-/about/work/lky100 /work/lky100 301
-/about/work/* /work/:splat 301
-/work/work/* /work/:splat 301
+/work/manipulating-gaze /work/shared-gaze 301
+/work/manipulating-gaze/ /work/shared-gaze 301
 
 # CV & Resume Shortlinks
 /cv.pdf /assets/docs/Artjom_Becker_CV_EN.pdf 302

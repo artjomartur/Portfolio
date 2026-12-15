@@ -61,7 +61,7 @@ async function z({ routeId: e, pathVariables: n, localeId: r, collectionItemId: 
             localeId: r,
             locales: U,
             preserveQueryParams: !0,
-            siteCanonicalURL: `https://artjom-portfolio.5zm9ccr6m9.workers.dev`,
+            siteCanonicalURL: `https://artjombecker.com`,
             EditorBar:
               i === void 0
                 ? void 0
@@ -247,7 +247,7 @@ e(() => {
           JkWXrvQQj: `whatido`,
           jT8rvFpy1: `images`,
           kbY2vMClY: `client`,
-          MivpxP5Sr: `lky100`,
+          MivpxP5Sr: `featured-secondary`,
           MpDyUXQWv: `featured`,
           rlF1kepKG: `showreel`,
           sxn5LS4dS: `intro`,
@@ -271,75 +271,10 @@ e(() => {
         page: I(() => import("./D0lh4E8zb0ezxPaTCd4uSTh5uhyCgccZ3ADoQt6oSKQ.BRnltetj.mjs")),
         path: `/about`,
       },
-      WYHwmHybk: {
-        elements: { OyVf6qF81: `top` },
-        page: I(() => import("./b2qR61hgFBqtYA-EGuLPSC4EYdBr4-jdIBfCPcU6uI4.D9mNy5Fh.mjs")),
-        path: `/lab`,
-      },
-      BQfPzQxJd: {
-        elements: { BZYbUSh30: `workherovideo`, uOvuMn8mB: `indexfooter`, X2KiOONm5: `top` },
-        page: I(() => import("./vDZN_ISvn_0ctw4w2HZ44PK2jpqLXeE54aHd3XbHyWc.DbREvaLP.mjs")),
-        path: `/work/leveling-up-rev-illimité`,
-      },
-      yQH2AVVxR: {
-        elements: { jQ6kaiRsU: `indexfooter`, OvzFHffPN: `top`, UhZ2I4ZFk: `workherovideo` },
-        page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
-        path: `/work/kinopolis`,
-      },
-      Q1TLs1t8l: {
-        elements: { dSLhlLBIJ: `indexfooter`, e1pb3vy8d: `workherovideo`, y7xxLGQA6: `top` },
-        page: I(() => import("./j78mO5YgyZzYNyd0iZ43p08L546UEqh8B_YR1hM75RE.6Y-pNI1O.mjs")),
-        path: `/work/the-rev-playground`,
-      },
-      eAldQdI30: {
-        elements: { cdQHJrBdO: `top`, Rby3Z_YSU: `indexfooter`, ZNVm2vGcQ: `workherovideo` },
-        page: I(() => import("./eQCeL-EgNtqbbLiLXuQxQwY5g1LzROjcU2sNJM3KE7I.DVDhnJiW.mjs")),
-        path: `/work/sit-virtual-open-house`,
-      },
-      HC6lAXg5r: {
-        elements: { mcJC88hwT: `top`, PDJSjvBKk: `workherovideo`, skwhMO8i4: `indexfooter` },
-        page: I(() => import("./qh4RWAexM9Eh-_a5Js8_N4dkuMgQmh9jIlRzD6ql5Ss.CSmPzZ2-.mjs")),
-        path: `/work/advancing-with-thermo-fisher-scientific`,
-      },
-      m9lVh9iu2: {
-        elements: { KvZUqDoxt: `indexfooter`, uUZyukORT: `top` },
-        page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
-        path: `/work/tsui-wah-restaurant`,
-      },
-      f4PIrYHTh: {
-        elements: { mKpfqhoz9: `indexfooter`, VCqCRhauy: `top` },
-        page: I(() => import("./anHwdefX3nxBk1exUAhj5jEpDJ5C0U449ZLgoiZfXuA.fGBCIk30.mjs")),
-        path: `/work/architect-of-mind`,
-      },
-      m93indqJA: {
-        elements: { AvT2PpWRn: `top`, gbrMHe0Bl: `indexfooter` },
-        page: I(() => import("./jTd8eHwVr4g4MY-d9cB_1NYBRXqdN9KMYNdSGuajEzo.BKKPaOHi.mjs")),
-        path: `/work/ranger-buddies-quest`,
-      },
-      KCyUwDA56: {
-        elements: { fS_0cxVWT: `indexfooter`, naXzwhcrb: `top` },
-        page: I(() => import("./DooSEW2qshTYU2GXOKd32m4xEVhJuvHb4SDTaXc5VXw.Egq0Yj7E.mjs")),
-        path: `/work/jumbo-signatures`,
-      },
-      ijlwf42cr: {
-        elements: { D6keZ1Wpm: `workherovideo`, PVt6rOmFi: `top`, xqVNXfHT8: `indexfooter` },
-        page: I(() => import("./KlD7PR-PNUBQfNe7gXiFGeCA02IBpFNjPwzaCp-F--E.CViMXefN.mjs")),
-        path: `/case-study/cs-leveling-up-rev-illimité`,
-      },
       dSDNeIh6R: {
         elements: { aHAruA3CG: `workherovideo`, CcUtnhmwK: `top`, jmPStNPZ3: `indexfooter` },
         page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
         path: `/case-study/cs-kinopolis`,
-      },
-      ZgFmrycH0: {
-        elements: { jAfeVstFp: `workherovideo`, UvGvRcRqz: `indexfooter`, zdtEVNMr8: `top` },
-        page: I(() => import("./Tcp9y-Q5p-BDK7loAw8jUK2XZgKbBa8YpkUhTTC85WU.CBBG4hFP.mjs")),
-        path: `/case-study/cs-sit-virtual-open-house`,
-      },
-      rSZTiGLn6: {
-        elements: { syATc_9HM: `workherovideo`, trrZONSzZ: `top`, v0ONkASEg: `indexfooter` },
-        page: I(() => import("./pcnuWgNB4NOdYWB6gV0HJioRAYV3usFLMs9r3BWertY.BCKntAzn.mjs")),
-        path: `/case-study/cs-the-rev-playground`,
       },
       tx7a9a68N: {
         elements: { Z7HKFmOQD: `indexfooter` },
