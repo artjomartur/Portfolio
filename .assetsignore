@@ -7,3 +7,4 @@ node_modules/
 .npx/
 *.log
 serve.js
+assets/videos/kinopolis_trailer.mp4

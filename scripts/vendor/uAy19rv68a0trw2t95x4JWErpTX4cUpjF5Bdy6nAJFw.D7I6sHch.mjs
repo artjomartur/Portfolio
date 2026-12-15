@@ -4521,15 +4521,15 @@ Cloudflare D1 & Vite`,
                               l(J, {
                                 links: [
                                   {
-                                    href: { webPageId: `f4PIrYHTh` },
+                                    href: `/work/architect-of-mind`,
                                     implicitPathVariables: void 0,
                                   },
                                   {
-                                    href: { webPageId: `f4PIrYHTh` },
+                                    href: `/work/architect-of-mind`,
                                     implicitPathVariables: void 0,
                                   },
                                   {
-                                    href: { webPageId: `f4PIrYHTh` },
+                                    href: `/work/architect-of-mind`,
                                     implicitPathVariables: void 0,
                                   },
                                 ],
@@ -6396,15 +6396,15 @@ Psychological Tasks`,
                                           children: l(J, {
                                             links: [
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                             ],
@@ -6573,15 +6573,15 @@ Psychological Tasks`,
                                           children: l(J, {
                                             links: [
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                               {
-                                                href: { webPageId: `f4PIrYHTh` },
+                                                href: `/work/architect-of-mind`,
                                                 implicitPathVariables: void 0,
                                               },
                                             ],

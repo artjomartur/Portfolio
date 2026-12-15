@@ -17,15 +17,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --surface: #f8f9fa;
-      --border: #dadce0;
-      --text: #202124;
-      --text-muted: #5f6368;
-      --play-green: #01875f;
-      --play-green-hover: #016e4d;
-      --play-green-soft: #e6f4ea;
-      --accent: #fe3c01;
+      --bg: #0A0A0E;
+      --surface: rgba(20, 20, 26, 0.92);
+      --border: rgba(255, 255, 255, 0.11);
+      --text: #FFFFFF;
+      --text-muted: rgba(255, 255, 255, 0.72);
+      --play-green: #FE3C01;
+      --play-green-hover: #ff5522;
+      --play-green-soft: rgba(254, 60, 1, 0.14);
+      --accent: #FE3C01;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -37,6 +37,9 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.55;
       min-height: 100vh;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(254, 60, 1, 0.09) 0%, transparent 38%),
+        radial-gradient(circle at 88% 35%, rgba(255, 138, 61, 0.07) 0%, transparent 40%);
     }
 
     /* Portfolio Top Bar */
@@ -44,10 +47,10 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid #eceff1;
+      background: rgba(10, 10, 14, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
     .nav-inner {
       max-width: 1160px;
@@ -62,7 +65,7 @@
       align-items: center;
       gap: 5px;
       text-decoration: none;
-      color: #202124;
+      color: #ffffff;
       font-family: 'Outfit', sans-serif;
       font-size: 26px;
       font-weight: 800;
@@ -82,7 +85,7 @@
       text-decoration: none;
       transition: color 0.2s;
     }
-    nav a:hover, nav a.active { color: #202124; }
+    nav a:hover, nav a.active { color: #ffffff; }
 
     /* Main Play Store Container */
     main {
@@ -192,7 +195,7 @@
       padding: 10px 18px;
       border-radius: 8px;
       border: 1px solid var(--border);
-      background: #fff;
+      background: rgba(255, 255, 255, 0.05);
       color: var(--play-green);
       font-family: 'Outfit', sans-serif;
       font-size: 14px;
@@ -232,7 +235,7 @@
       scroll-snap-type: x mandatory;
     }
     .screenshots-track::-webkit-scrollbar { height: 6px; }
-    .screenshots-track::-webkit-scrollbar-track { background: #f1f3f4; border-radius: 3px; }
+    .screenshots-track::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.06); border-radius: 3px; }
     .screenshots-track::-webkit-scrollbar-thumb { background: #bdc1c6; border-radius: 3px; }
 
     .shot-card {
@@ -282,7 +285,7 @@
     }
     .feature-box {
       background: var(--surface);
-      border: 1px solid #e8eaed;
+      border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 12px;
       padding: 16px 18px;
     }
@@ -311,7 +314,7 @@
       font-size: 13px;
       font-weight: 500;
       color: #3c4043;
-      background: #fff;
+      background: rgba(255, 255, 255, 0.05);
     }
 
     /* Data Safety / Research Box */
@@ -392,7 +395,7 @@
     .bar-track {
       flex: 1;
       height: 9px;
-      background: #e8eaed;
+      background: rgba(255, 255, 255, 0.08);
       border-radius: 9999px;
       overflow: hidden;
     }
@@ -408,10 +411,10 @@
       gap: 14px;
     }
     .review-card {
-      border: 1px solid #e8eaed;
+      border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 12px;
       padding: 16px 18px;
-      background: #fff;
+      background: rgba(255, 255, 255, 0.05);
     }
     .review-head {
       display: flex;
@@ -448,7 +451,7 @@
       gap: 14px;
       padding: 14px;
       border-radius: 12px;
-      border: 1px solid #e8eaed;
+      border: 1px solid rgba(255, 255, 255, 0.11);
       text-decoration: none;
       color: inherit;
       transition: background 0.2s, border-color 0.2s, transform 0.2s;
@@ -508,7 +511,7 @@
       max-width: 1080px;
       margin: 0 auto;
       padding: 28px 24px 44px;
-      border-top: 1px solid #e8eaed;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       display: flex;
       justify-content: space-between;
       align-items: center;
