@@ -1,0 +1,206 @@
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage[ngerman]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+\geometry{
+  top=0.85cm,
+  bottom=0.85cm,
+  left=1.2cm,
+  right=1.2cm
+}
+
+\pagestyle{empty}
+
+% Borderless clickable PDF links without external hyperref/rerunfilecheck dependency
+\providecommand{\href}[2]{%
+  \ifdefined\pdfstartlink
+    \pdfstartlink attr{/Border[0 0 0]} user{/Subtype/Link /A<< /Type/Action /S/URI /URI(#1) >>}#2\pdfendlink
+  \else
+    #2%
+  \fi
+}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting (pure LaTeX, no titlesec dependency)
+\renewcommand{\section}[1]{%
+  \par\vspace{5pt}%
+  {\scshape\raggedright\large\bfseries #1\par}%
+  \vspace{1.5pt}%
+  {\color{black}\hrule height 0.4pt}%
+  \vspace{2pt}%
+}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{0.0in}%
+    \setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\partopsep}{0pt}%
+    \setlength{\itemsep}{3pt}%
+    \setlength{\parsep}{0pt}%
+  }%
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{list}}
+\newcommand{\resumeItemListStart}{%
+  \begin{list}{\raisebox{0.25ex}{\tiny$\bullet$}}{%
+    \setlength{\leftmargin}{0.15in}%
+    \setlength{\labelwidth}{0.1in}%
+    \setlength{\labelsep}{0.05in}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\partopsep}{0pt}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+  }%
+}
+\newcommand{\resumeItemListEnd}{\end{list}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape \textbf{Artjom Becker}} \\ \vspace{3pt}
+    \small \textbf{Software Engineer \& Informatikstudent an der TU Darmstadt} \\ \vspace{3pt}
+    \small Darmstadt, Deutschland $|$ \href{mailto:hi@artjombecker.com}{\underline{hi@artjombecker.com}} $|$ Portfolio: \href{https://artjombecker.com}{\underline{artjombecker.com}} $|$ GitHub: \href{https://github.com/artjomartur}{\underline{github.com/artjomartur}}
+\end{center}
+\vspace{-6pt}
+
+%-----------AUSBILDUNG-----------
+\section{Ausbildung}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technische Universit\"at Darmstadt (TU Darmstadt)}{Darmstadt, Deutschland}
+      {B.Sc. Informatik (Computer Science)}{Okt 2023 -- heute}
+      \resumeItemListStart
+        \resumeItem{\textbf{Schwerpunkte}: Software Engineering, K\"unstliche Intelligenz, Mensch-Computer-Interaktion \& Verteilte Systeme.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Goethe-Universit\"at Frankfurt am Main}{Frankfurt am Main, Deutschland}
+      {B.Sc. Informatik (Anwendungsfach Psychologie $\cdot$ Wechsel an die TU Darmstadt)}{Okt 2021 -- Sep 2023}
+      \resumeItemListStart
+        \resumeItem{Fundierte theoretische Informatik, Algorithmen \& Datenstrukturen, Lineare Algebra und Diskrete Mathematik.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Gymnasiale Oberstufe}{Hessen, Deutschland}
+      {Allgemeine Hochschulreife (Abitur) $\cdot$ Leistungskurse: Mathematik \& Informatik}{Abschluss 2021}
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------BERUFSERFAHRUNG & LEITUNG-----------
+\section{Berufserfahrung \& Leitung}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technische Universit\"at Darmstadt}{Darmstadt, Deutschland}
+      {Leitender Tutor \& Agile Projektkoordinator (HiWi TPSE)}{Okt 2026 -- Apr 2027}
+      \resumeItemListStart
+        \resumeItem{Erreichte eine 100\,\% termingerechte Meilenstein-Abgabe \"uber knapp 95 Entwicklerteams (ca.\ 500 Studierende) hinweg, gemessen an den Projektabnahmen, durch \"ubergeordnete F\"uhrung und Mentoring von knapp 20 Teamleitern.}
+        \resumeItem{Reduzierte team\"ubergreifende Entwicklungsblocker, gemessen an konsistenten Sprint-Abschl\"ussen, durch Moderation von Sprint Plannings, Architektur-Reviews und Retrospektiven.}
+        \resumeItem{Zuvor selbst Teamleiter im TPSE-Praktikum (WiSe 2025/26, Note: 1,3) -- daraufhin Berufung als Leitender Tutor (HiWi).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kinopolis}{Hessen, Deutschland}
+      {Mitarbeiter im Service}{Apr 2025 -- heute}
+      \resumeItemListStart
+        \resumeItem{Sichere Abwicklung des Prime-Time-Einlass- und Kassenbetriebs f\"ur hunderte G\"aste pro Schicht, gemessen an reibungslosen Saalwechseln ohne R\"uckstau, durch strukturierte Besucherlenkung und z\"ugige Ticket-/Concession-Abfertigung.}
+        \resumeItem{\textbf{Prozess-Engineering (Eigeninitiative)}: Beschleunigte Saal\"ubergaben und Schichtkoordination \"uber 18 Standorte hinweg, gemessen an durchg\"angig protokollierten Einlass-, Reinigungs- und Bedarfsdaten, durch Entwicklung der webbasierten \textit{Kinopolis Automation Suite}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Exinpa}{Deutschland}
+      {Werkstudent}{Aug 2025 -- Jan 2026}
+      \resumeItemListStart
+        \resumeItem{Steigerte die Verst\"andlichkeit interdisziplin\"arer Lehrinhalte, gemessen an einsatzbereiten Seminarunterlagen, durch didaktische Aufbereitung an der Schnittstelle von Informatik und Kognitionspsychologie.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Einzelhandel \& Gastronomie (Aramark, Rewe, dm)}{Frankfurt \& Darmstadt, Deutschland}
+      {Mitarbeiter Service, Kasse \& Logistik}{Sep 2019 -- Jul 2025}
+      \resumeItemListStart
+        \resumeItem{Sorgte f\"ur reibungslose Abl\"aufe im Kundenservice unter Spitzenlast, gemessen an pr\"azisen Kassenabschl\"ussen und schneller Abfertigung, durch zielgerichtete Teamkoordination.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------EHRENAMT-----------
+\section{Ehrenamtliches Engagement}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Studierendenwohnheim Darmstadt}{Darmstadt, Deutschland}
+      {Netztutor}{Dez 2026 -- heute}
+      \resumeItemListStart
+        \resumeItem{Sicherte eine stabile Netzwerk- und WLAN-Verf\"ugbarkeit \"uber 4 Wohnheimstandorte hinweg, gemessen an kurzen Reaktionszeiten im First-Level-Support, durch proaktive Infrastruktur-Administration.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {SG Bornheim}{Frankfurt am Main, Deutschland}
+      {Assistenztrainer Turnen}{Nov 2025 -- M\"ar 2026}
+      \resumeItemListStart
+        \resumeItem{F\"orderte die motorische Entwicklung von Kinder- und Jugendgruppen, gemessen an verletzungsfreien Trainingseinheiten, durch strukturierte \"Ubungsanleitung und Sicherheitsstandards.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------PROJEKTE-----------
+\section{Ausgew\"ahlte Projekte}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Architect of Mind} $|$ \emph{Unity 3D, C\#, Blender, Kognitive Systeme}}{2026}
+      \resumeItemListStart
+        \resumeItem{Machte Kognitive Verhaltenstherapie (KVT) als physische Gedankenbr\"ucken-R\"atsel erlebbar, gemessen an einer quantitativen Nutzerstudie, durch Entwicklung einer interaktiven 3D-Anwendung.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Kinopolis Automation Suite} $|$ \emph{Web-Plattform, Live-Betrieb, Prognose (kinopolis.artjombecker.com)}}{2026}
+      \resumeItemListStart
+        \resumeItem{Webbasierte Kino-Schaltzentrale mit Echtzeit-Saalstatus, CPL- \& Laser-Automation, digitalem Funkruf/Schichtbuch und smarter Popcorn-Bedarfsprognose.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Shared Gaze Visualizations (HCI-Forschungsprojekt)} $|$ \emph{Mixed Reality, Empirische Studie}}{2026}
+      \resumeItemListStart
+        \resumeItem{Untersuchte den Einfluss r\"aumlicher Offsets und Latenzen bei MR-Shared-Gaze-Cues auf Vertrauen und Leistung, gemessen an empirischen HCI-Studiendaten, durch kontrolliertes Experimentaldesign.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------KENNTNISSE-----------
+\section{Kenntnisse \& Qualifikationen}
+ \begin{list}{}{\setlength{\leftmargin}{0.15in}\setlength{\labelwidth}{0pt}\setlength{\labelsep}{0pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}}
+    \small{\item{
+     \textbf{Programmiersprachen}: Java, C\#, Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C/C++ (Grundkenntnisse) \\
+     \textbf{Engines \& Frameworks}: Unity 3D, React, Next.js, Node.js, Cloudflare Workers / Edge Runtime, Docker, Git/GitHub \\
+     \textbf{Methoden \& Konzepte}: Agile Frameworks (Scrum, Kanban), Software-Architektur, Verteilte Systeme, CI/CD, UI/UX \\
+     \textbf{Sprachen}: Deutsch (Muttersprache), Russisch (Muttersprache), Englisch (Flie\ss end / C1), Franz\"osisch (B1)
+    }}
+ \end{list}
+
+\end{document}

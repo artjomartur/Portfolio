@@ -1,0 +1,206 @@
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{geometry}
+
+\geometry{
+  top=0.8cm,
+  bottom=0.8cm,
+  left=1.2cm,
+  right=1.2cm
+}
+
+\pagestyle{empty}
+
+% Borderless clickable PDF links without external hyperref/rerunfilecheck dependency
+\providecommand{\href}[2]{%
+  \ifdefined\pdfstartlink
+    \pdfstartlink attr{/Border[0 0 0]} user{/Subtype/Link /A<< /Type/Action /S/URI /URI(#1) >>}#2\pdfendlink
+  \else
+    #2%
+  \fi
+}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting (pure LaTeX, no titlesec dependency)
+\renewcommand{\section}[1]{%
+  \par\vspace{4pt}%
+  {\scshape\raggedright\large\bfseries #1\par}%
+  \vspace{1.5pt}%
+  {\color{black}\hrule height 0.4pt}%
+  \vspace{1.5pt}%
+}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{0.0in}%
+    \setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\partopsep}{0pt}%
+    \setlength{\itemsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+  }%
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{list}}
+\newcommand{\resumeItemListStart}{%
+  \begin{list}{\raisebox{0.25ex}{\tiny$\bullet$}}{%
+    \setlength{\leftmargin}{0.15in}%
+    \setlength{\labelwidth}{0.1in}%
+    \setlength{\labelsep}{0.05in}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\partopsep}{0pt}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\parsep}{0pt}%
+  }%
+}
+\newcommand{\resumeItemListEnd}{\end{list}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape \textbf{Artjom Becker}} \\ \vspace{3pt}
+    \small \textbf{Software Engineer \& CS Student at TU Darmstadt} \\ \vspace{3pt}
+    \small Darmstadt, Germany $|$ \href{mailto:hi@artjombecker.com}{\underline{hi@artjombecker.com}} $|$ Portfolio: \href{https://artjombecker.com}{\underline{artjombecker.com}} $|$ GitHub: \href{https://github.com/artjomartur}{\underline{github.com/artjomartur}}
+\end{center}
+\vspace{-6pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technical University of Darmstadt (TU Darmstadt)}{Darmstadt, Germany}
+      {B.Sc. in Computer Science (Informatik)}{Oct 2023 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Focus}: Software Engineering, Artificial Intelligence, Human-Computer Interaction \& Distributed Systems.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Goethe University Frankfurt}{Frankfurt am Main, Germany}
+      {B.Sc. in Computer Science (Minor: Psychology $\cdot$ Transferred to TU Darmstadt)}{Oct 2021 -- Sep 2023}
+      \resumeItemListStart
+        \resumeItem{Foundations of theoretical computer science, algorithms and data structures, linear algebra, and discrete mathematics.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Gymnasium / High School}{Hessen, Germany}
+      {Abitur (University Entrance Qualification) $\cdot$ Advanced Courses: Mathematics \& Computer Science}{Graduated 2021}
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience \& Academic Leadership}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technical University of Darmstadt}{Darmstadt, Germany}
+      {Lead Teaching Assistant \& Agile Project Coordinator (HiWi TPSE)}{Oct 2026 -- Apr 2027}
+      \resumeItemListStart
+        \resumeItem{Achieved 100\% on-time milestone delivery across nearly 95 project teams (~500 students), measured by final client sign-offs, by leading and mentoring nearly 20 team leads.}
+        \resumeItem{Minimized cross-team engineering blockers, measured by consistent sprint completions, by facilitating sprint plannings, architecture reviews, and retrospectives.}
+        \resumeItem{Previously Team Lead in the TPSE practicum (Winter 2025/26, grade: 1.3 / A) and subsequently recruited as Lead TA.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kinopolis}{Hessen, Germany}
+      {Cinema Service Associate}{Apr 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Ensured smooth prime-time admission and POS operations for hundreds of guests per shift, measured by zero-backlog hall turnovers, through structured crowd flow management and rapid ticket/concession handling.}
+        \resumeItem{\textbf{Operations Engineering (Initiative)}: Streamlined hall turnovers and shift coordination across 18 locations, measured by unified live admission, cleaning, and concession tracking, by building the web-based \textit{Kinopolis Automation Suite}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Exinpa}{Germany}
+      {Working Student (Werkstudent)}{Aug 2025 -- Jan 2026}
+      \resumeItemListStart
+        \resumeItem{Improved accessibility of interdisciplinary coursework, measured by ready-to-teach seminar decks, by structuring modules bridging Computer Science and Psychology.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Retail \& Gastronomy (Aramark, Rewe, dm)}{Frankfurt \& Darmstadt, Germany}
+      {Customer Service \& Logistics Associate}{Sep 2019 -- Jul 2025}
+      \resumeItemListStart
+        \resumeItem{Maintained seamless customer service under peak retail load, measured by accurate POS reconciliations and rapid checkout throughput, through agile team coordination.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------VOLUNTEERING & COMMUNITY-----------
+\section{Volunteering \& Community}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Student Residence Hall Darmstadt (Wohnheim)}{Darmstadt, Germany}
+      {Network Tutor (Netztutor)}{Dec 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Sustained reliable LAN/Wi-Fi connectivity across 4 residence halls, measured by rapid 1st-level ticket resolution, through proactive network administration.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {SG Bornheim}{Frankfurt am Main, Germany}
+      {Assistant Gymnastics Coach (Assistenztrainer Turnen)}{Nov 2025 -- Mar 2026}
+      \resumeItemListStart
+        \resumeItem{Advanced motor skill development across youth gymnastics groups, measured by injury-free sessions, through structured coaching and strict safety compliance.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------PROJECTS-----------
+\section{Featured Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Architect of Mind} $|$ \emph{Unity 3D, C\#, Blender, Interactive Systems}}{2026}
+      \resumeItemListStart
+        \resumeItem{Translated cognitive behavioral restructuring into spatial bridge puzzles, measured by a quantitative user study at TU Darmstadt, by engineering an interactive 3D application.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Kinopolis Automation Suite} $|$ \emph{Web Platform, Live Operations, Forecasting (kinopolis.artjombecker.com)}}{2026}
+      \resumeItemListStart
+        \resumeItem{Web-based cinema operations hub featuring real-time hall status, CPL \& laser automation, digital radio/shift logbook, and smart concession demand forecasting.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Shared Gaze Visualizations (HCI Research)} $|$ \emph{Mixed Reality, Empirical Study}}{2026}
+      \resumeItemListStart
+        \resumeItem{Quantified how spatial offsets and temporal lags in MR shared-gaze cues affect user trust and performance, measured by empirical HCI study metrics, through controlled experimental design.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{list}{}{\setlength{\leftmargin}{0.15in}\setlength{\labelwidth}{0pt}\setlength{\labelsep}{0pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}}
+    \small{\item{
+     \textbf{Languages}: Java, C\#, Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C/C++ (Basics) \\
+     \textbf{Engines \& Frameworks}: Unity 3D, React, Next.js, Node.js, Cloudflare Workers / Edge Runtime, Docker, Git/GitHub \\
+     \textbf{Methods \& Concepts}: Agile Frameworks (Scrum, Kanban), Software Architecture, Distributed Systems, CI/CD, UI/UX \\
+     \textbf{Spoken Languages}: German (Native), Russian (Native), English (Fluent / C1), French (Intermediate / B1)
+    }}
+ \end{list}
+
+\end{document}
