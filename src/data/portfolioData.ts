@@ -168,8 +168,9 @@ export const PROJECT_SECTIONS: ProjectSection[] = [
     id: 'other',
     navLabel: 'Other',
     title: 'Other work',
-    subtitle: 'Academic systems, agile leadership, and interactive prototypes.',
-    meta: 'TU Darmstadt · Goethe University · Side Projects',
+    subtitle: 'Agile practicum leadership at TU Darmstadt and selected visual explorations.',
+    meta: 'TU Darmstadt · Selected Visuals',
+    icon: '/assets/images/projects/tuda_logo.png',
     items: [
       {
         kind: 'image',
@@ -178,28 +179,18 @@ export const PROJECT_SECTIONS: ProjectSection[] = [
       },
       {
         kind: 'image',
-        label: 'distributed systems — full-stack',
-        image: '/assets/images/projects/distributed_systems.jpg',
+        label: 'kinopolis — projection & edge sync',
+        image: '/assets/images/projects/kinopolis_story_projection.jpg',
       },
       {
         kind: 'image',
-        label: 'autonomous agent workspace',
-        image: '/assets/images/projects/autonomous_agent_view.png',
+        label: 'kinopolis — automated shift report',
+        image: '/assets/images/projects/kinopolis_story_shiftreport.jpg',
       },
       {
         kind: 'image',
-        label: 'real-time 3D rendering engine',
-        image: '/assets/images/projects/realtime_3d_engine.jpg',
-      },
-      {
-        kind: 'image',
-        label: 'relational algebra studio',
-        image: '/assets/images/projects/relational_algebra_view.png',
-      },
-      {
-        kind: 'image',
-        label: 'interactive lab',
-        image: '/assets/images/projects/interactive_lab.jpg',
+        label: 'aom — cognitive thought puzzle',
+        image: '/assets/images/projects/aom_thought_puzzle.jpg',
       },
     ],
   },
@@ -211,6 +202,7 @@ export const EXPERIENCE_GROUPS = [
     rows: [
       { company: 'TU Darmstadt (HiWi TPSE)', meta: 'Lead TA & Agile Coordinator / 2026 – 2027' },
       { company: 'Kinopolis', meta: 'Cinema Service & Automation / 2025 – Present' },
+      { company: 'MWTK', meta: 'Digital Infrastructure & SEO / 2026 – Present' },
       { company: 'Exinpa', meta: 'Working Student / 2025 – 2026' },
       { company: 'Retail & Hospitality (Aramark, Rewe, dm)', meta: 'Service & Logistics / 2019 – 2025' },
     ],
