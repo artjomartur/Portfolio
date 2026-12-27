@@ -9,3 +9,4 @@ node_modules/
 export.log
 export-report.json
 scratch/
+public/assets/
