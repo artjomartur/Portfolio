@@ -388,12 +388,12 @@ export const RECOGNITION_ROWS_BY_LANG = {
   en: [
     { title: 'B.Sc. Computer Science — TU Darmstadt', year: '2023 – Present' },
     { title: 'Computer Science Studies — Goethe University Frankfurt', year: '2021 – 2023' },
-    { title: 'Abitur — General Higher Education Entrance (Hessen)', year: '2021' },
+    { title: 'Abitur — General Higher Education Entrance (Frankfurt am Main)', year: '2021' },
   ],
   de: [
     { title: 'B.Sc. Informatik — TU Darmstadt', year: '2023 – heute' },
     { title: 'Informatik-Studium — Goethe-Universität Frankfurt', year: '2021 – 2023' },
-    { title: 'Abitur — Allgemeine Hochschulreife (Hessen)', year: '2021' },
+    { title: 'Abitur — Allgemeine Hochschulreife (Frankfurt am Main)', year: '2021' },
   ],
 };
 
