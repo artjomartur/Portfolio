@@ -1,0 +1,159 @@
+import { t as e } from "./rolldown-runtime.Bi-D_2cA.mjs";
+import {
+  L as t,
+  M as n,
+  T as r,
+  _ as i,
+  o as a,
+  s as o,
+  y as s,
+  z as c,
+} from "./react.BF5K0J5z.mjs";
+import { A as l, Dt as u, J as d, K as f, o as p, wt as m } from "./framer.Dcw9ntq7.mjs";
+import { S as h, x as g } from "./toplevel-deps.D1h51CO2.mjs";
+import { a as _, i as v, o as y, r as b, s as x } from "./sF4YYZ5IK.DDI4URvb.mjs";
+var S, C, w, T, E, D, O, k;
+function A() {
+  return (A = e(() => {
+    (t(),
+      o(),
+      r(),
+      d(),
+      h(),
+      x(),
+      (S = [
+        {
+          displayName: `Email`,
+          name: `email`,
+          type: `string`,
+          format: `email`,
+          required: !0,
+          overridable: !1,
+          placeholder: `Email`,
+          render: !0,
+          hidden: !1,
+        },
+      ]),
+      (C = `signin_send_otp`),
+      (w = `Send Code`),
+      (T = `${C}_button_label`),
+      (E = u(function ({ ...e }) {
+        let t = m(),
+          [r, o] = i(S),
+          [l, u] = i(void 0),
+          d = n(() => ({ ...e.button, label: e.button[T] }), [e.button, e.button[T]]);
+        (s(() => {
+          let e = y(`email`);
+          u({ email: e });
+        }, []),
+          s(() => {
+            if (e.inputFields) {
+              let t = [];
+              (S.forEach((n, r) => {
+                let i = D(n.name);
+                if (!(i in e.inputFields)) return;
+                let a = e.inputFields[i],
+                  o = a.render || !0,
+                  s = a.hidden || !1,
+                  c = a.displayName,
+                  l = c;
+                o === !0 && t.push({ ...n, hidden: s, displayName: c, placeholder: l });
+              }),
+                o(t));
+            }
+          }, [void 0, e.inputFields]));
+        let p = async (e) => {
+            let t = await g({ email: e.email, type: `sign-in` });
+            return t.error
+              ? { ok: !1, message: t.error.message }
+              : {
+                  ok: !0,
+                  message: t.data?.message || `Email instructions sent.`,
+                  data: { email: e.email },
+                };
+          },
+          h = (n) => {
+            let r = n?.email,
+              i = e.link;
+            if (i && typeof i == `string` && r)
+              try {
+                let e = i.trim();
+                if (!e) return;
+                let n = ``;
+                if (e.startsWith(`/`)) {
+                  let [t] = e.split(`#`);
+                  n = t.split(`?`)[0];
+                } else
+                  n =
+                    c === void 0
+                      ? new URL(e, `https://example.com`).pathname
+                      : new URL(e, c.location.origin).pathname;
+                if (!n) return;
+                let a = `email=${encodeURIComponent(String(r))}`,
+                  { routeId: o, pathVariables: s } = f(t.routes, n);
+                o && t.navigate(o, a, s);
+              } catch {}
+          };
+        return /*#__PURE__*/ a(b, {
+          ...e,
+          button: d,
+          fields: r,
+          defaultValues: l,
+          onSubmit: p,
+          onSuccess: h,
+        });
+      }, [])),
+      (D = (e) =>
+        e
+          .split(`_`)
+          .map((e, t) => (t === 0 ? e : e.charAt(0).toUpperCase() + e.slice(1)))
+          .join(``)),
+      (O = {}),
+      S.forEach((e, t) => {
+        let n = D(e.name);
+        O[n] = {
+          title: `${e.displayName}`,
+          type: p.Object,
+          controls: {
+            render:
+              e.overridable === !0
+                ? { title: `Render`, type: p.Boolean, defaultValue: !0 }
+                : void 0,
+            hidden:
+              e.overridable === !0
+                ? {
+                    title: `Hidden`,
+                    type: p.Boolean,
+                    defaultValue: !1,
+                    hidden: (e) => e.render === !0,
+                  }
+                : void 0,
+            displayName: {
+              title: `Display Name`,
+              type: p.String,
+              defaultValue: e.displayName,
+              hidden: (e) => e.render === !0 && e.hidden === !1,
+            },
+          },
+        };
+      }),
+      (k = {
+        ...v,
+        autoFocus: { ...v.autoFocus, defaultValue: !0 },
+        inputFields: { title: `Inputs`, type: p.Object, controls: O },
+        link: { title: `Redirect`, type: p.Link },
+        button: {
+          ...v.button,
+          controls: {
+            ...v.button.controls,
+            label: void 0,
+            [T]: { ...v.button.controls.label, defaultValue: w },
+          },
+        },
+      }),
+      l(E, { ...k, ..._ }),
+      (E.defaultProps = { ...b.defaultProps, ...E.defaultProps }));
+  }))();
+}
+export { A as n, E as t };
+//# sourceMappingURL=SendOTP.BZUrRfIy.mjs.map
