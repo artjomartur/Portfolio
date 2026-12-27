@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+rtjimport { useRef, useState } from 'react';
 import { Lang, UI_COPY } from '../data/i18n';
 import { CarouselItem, ProjectSection } from '../data/portfolioData';
 
@@ -28,8 +28,6 @@ export function ProjectCarousel({
       scrollLeft: track.scrollLeft,
       moved: false,
     };
-    setDragging(true);
-    track.setPointerCapture(e.pointerId);
   };
 
   const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -37,8 +35,14 @@ export function ProjectCarousel({
     const track = trackRef.current;
     if (!st.active || !track) return;
     const dx = e.clientX - st.startX;
-    if (Math.abs(dx) > 6) st.moved = true;
-    track.scrollLeft = st.scrollLeft - dx;
+    if (!st.moved && Math.abs(dx) > 6) {
+      st.moved = true;
+      setDragging(true);
+      track.setPointerCapture(e.pointerId);
+    }
+    if (st.moved) {
+      track.scrollLeft = st.scrollLeft - dx;
+    }
   };
 
   const endDrag = (e: React.PointerEvent<HTMLDivElement>) => {
