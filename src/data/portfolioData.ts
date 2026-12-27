@@ -53,6 +53,7 @@ export const PROJECT_SECTIONS_BY_LANG: Record<Lang, ProjectSection[]> = {
       title: 'Kinopolis',
       subtitle: 'Real-time cinema operations & edge automation.',
       meta: 'Software Engineer · 2026 · Voluntary Initiative',
+      metaLink: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       icon: '/assets/images/projects/kinopolis_oli_icon.jpg',
       items: [
         {
@@ -194,6 +195,7 @@ export const PROJECT_SECTIONS_BY_LANG: Record<Lang, ProjectSection[]> = {
       title: 'Kinopolis',
       subtitle: 'Echtzeit-Kinobetrieb & Edge-Automatisierung.',
       meta: 'Software Engineer · 2026 · Eigeninitiative',
+      metaLink: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       icon: '/assets/images/projects/kinopolis_oli_icon.jpg',
       items: [
         {

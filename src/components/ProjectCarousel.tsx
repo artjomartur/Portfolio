@@ -1,4 +1,4 @@
-rtjimport { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { Lang, UI_COPY } from '../data/i18n';
 import { CarouselItem, ProjectSection } from '../data/portfolioData';
 
