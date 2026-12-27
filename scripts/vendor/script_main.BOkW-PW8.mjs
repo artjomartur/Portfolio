@@ -276,6 +276,15 @@ e(() => {
         page: I(() => import("./Jb5kwfM9HZfrK9oZsoQOS7qSh61bCf0JugEMbPhv3qc.DoPpUNiU.mjs")),
         path: `/case-study/cs-kinopolis`,
       },
+      f4PIrYHTh: {
+        path: `/work/architect-of-mind`,
+      },
+      sharedGaze: {
+        path: `/work/shared-gaze`,
+      },
+      cvPage: {
+        path: `/cv`,
+      },
       tx7a9a68N: {
         elements: { Z7HKFmOQD: `indexfooter` },
         page: I(() => import("./-3mkUl0uYrqswUsQ-bcIytn1hJAsm4dltORis_zG-8g.4eRR5M_W.mjs")),
