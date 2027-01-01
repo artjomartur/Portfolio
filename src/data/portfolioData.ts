@@ -101,7 +101,7 @@ export const PROJECT_SECTIONS_BY_LANG: Record<Lang, ProjectSection[]> = {
       title: 'Architect of Mind',
       subtitle: 'Cognitive restructuring as an interactive 3D game.',
       meta: 'Unity 3D & C# · 2026 · TU Darmstadt',
-      metaLink: { label: 'informatik.tu-darmstadt.de ↗', href: 'https://www.informatik.tu-darmstadt.de/' },
+      metaLink: { label: 'aom.artjombecker.com ↗', href: 'https://aom.artjombecker.com' },
       icon: '/assets/images/projects/aom_fox_architect.jpg',
       items: [
         {
@@ -243,7 +243,7 @@ export const PROJECT_SECTIONS_BY_LANG: Record<Lang, ProjectSection[]> = {
       title: 'Architect of Mind',
       subtitle: 'Kognitive Umstrukturierung als interaktives 3D-Spiel.',
       meta: 'Unity 3D & C# · 2026 · TU Darmstadt',
-      metaLink: { label: 'informatik.tu-darmstadt.de ↗', href: 'https://www.informatik.tu-darmstadt.de/' },
+      metaLink: { label: 'aom.artjombecker.com ↗', href: 'https://aom.artjombecker.com' },
       icon: '/assets/images/projects/aom_fox_architect.jpg',
       items: [
         {
