@@ -188,16 +188,16 @@ video {
 }
 
 .signature-pro {
-  font-family: 'Great Vibes', cursive;
-  font-size: 34px;
-  line-height: 1.15;
+  font-family: 'La Belle Aurore', cursive;
+  font-size: 32px;
+  line-height: 1.1;
   font-weight: 400;
-  letter-spacing: 0.015em;
-  transform: rotate(-1.5deg);
+  letter-spacing: -0.01em;
+  transform: rotate(-2deg);
   transform-origin: left center;
   user-select: none;
   clip-path: inset(0 100% 0 0);
-  animation: sig-reveal 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: sig-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes sig-reveal {
