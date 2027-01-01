@@ -184,18 +184,21 @@ video {
 .signature-svg {
   color: var(--signature);
   margin-bottom: 18px;
-  display: inline-block;
+  display: block;
 }
 
-.signature-pro {
-  font-family: 'La Belle Aurore', cursive;
-  font-size: 32px;
-  line-height: 1.1;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  transform: rotate(-2deg);
-  transform-origin: left center;
-  user-select: none;
+.signature-mask {
+  width: 175px;
+  height: 46px;
+  background-color: var(--signature);
+  -webkit-mask-image: url('/assets/images/signature_artjom.png');
+  mask-image: url('/assets/images/signature_artjom.png');
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: left center;
+  mask-position: left center;
   clip-path: inset(0 100% 0 0);
   animation: sig-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
@@ -207,7 +210,7 @@ video {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .signature-pro {
+  .signature-mask {
     animation: none;
     clip-path: inset(0 0 0 0);
   }

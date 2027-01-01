@@ -1,7 +1,9 @@
 export function SignatureSvg() {
   return (
-    <div className="signature-svg signature-pro" aria-label="Artjom Becker signature">
-      <span>Artjom Becker</span>
-    </div>
+    <div
+      className="signature-svg signature-mask"
+      role="img"
+      aria-label="Artjom Becker signature"
+    />
   );
 }
