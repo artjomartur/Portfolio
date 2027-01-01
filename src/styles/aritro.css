@@ -183,37 +183,7 @@ video {
 
 .signature-svg {
   color: var(--signature);
-  margin-bottom: 18px;
-  display: block;
-}
-
-.signature-mask {
-  width: 175px;
-  height: 46px;
-  background-color: var(--signature);
-  -webkit-mask-image: url('/assets/images/signature_artjom.png');
-  mask-image: url('/assets/images/signature_artjom.png');
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-size: contain;
-  mask-size: contain;
-  -webkit-mask-position: left center;
-  mask-position: left center;
-  clip-path: inset(0 100% 0 0);
-  animation: sig-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes sig-reveal {
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .signature-mask {
-    animation: none;
-    clip-path: inset(0 0 0 0);
-  }
+  margin-bottom: 24px;
 }
 
 .hero-h1 {
