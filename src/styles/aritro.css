@@ -419,7 +419,7 @@ video {
   -webkit-backdrop-filter: blur(12px);
   color: var(--heading);
   box-shadow: var(--nav-shadow);
-  opacity: 0;
+  opacity: 0.55;
   transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
 }
 .carousel-wrap:hover .carousel-nav {

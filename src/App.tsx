@@ -8,7 +8,7 @@ import { ProjectCarousel } from './components/ProjectCarousel';
 import { ResumePage } from './components/ResumePage';
 import { ThemeToggle } from './components/ThemeToggle';
 import { Lang } from './data/i18n';
-import { CarouselItem, PROJECT_SECTIONS_BY_LANG } from './data/portfolioData';
+import { CarouselItem, CASE_STUDIES_BY_LANG, PROJECT_SECTIONS_BY_LANG } from './data/portfolioData';
 
 function getInitialLang(): Lang {
   try {
@@ -96,6 +96,21 @@ export function App() {
 
   const isResume = path === '/resume' || path === '/cv';
   const caseMatch = path.match(/^\/work\/([^/]+)/);
+
+  useEffect(() => {
+    if (isResume) {
+      document.title = lang === 'de' ? 'Lebenslauf — Artjom Becker' : 'Resume — Artjom Becker';
+    } else if (caseMatch) {
+      const studies = CASE_STUDIES_BY_LANG[lang];
+      const study = studies[caseMatch[1]] ?? studies.kinopolis;
+      document.title = `${study.title} — Artjom Becker`;
+    } else {
+      document.title =
+        lang === 'de'
+          ? 'Artjom Becker — Software Engineer & Informatikstudent'
+          : 'Artjom Becker — Software Engineer & CS Student';
+    }
+  }, [isResume, caseMatch, lang]);
 
   return (
     <>

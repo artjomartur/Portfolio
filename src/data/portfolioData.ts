@@ -34,6 +34,8 @@ export interface CaseStudyDetail {
   year: string;
   role: string;
   intro: string;
+  liveUrl?: { label: string; href: string };
+  repoUrl?: string;
   outcomes: { value: string; label: string }[];
   sections: {
     heading: string;
@@ -405,6 +407,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'Kinopolis (Voluntary Initiative)',
       year: '2026',
       role: 'Software Engineer · React, Vite, Cloudflare Workers & D1',
+      liveUrl: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       intro:
         'Conceived and engineered on my own initiative from practical cinema service experience: across 8 parallel screening halls, real-time visibility over occupancy, concession peaks, and offline-first admission eliminates queues and manual end-of-shift spreadsheets.',
       outcomes: [
@@ -438,6 +441,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'Kinopolis Automation Suite',
       year: '2026',
       role: '3D Visual Direction · German Voiceover & Score',
+      liveUrl: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       intro:
         'A 60-second 16:9 German product trailer combining 7 custom 3D animated bear scenes, synchronized voiceover, and orchestral scoring to explain every operational module.',
       outcomes: [
@@ -466,6 +470,8 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'TU Darmstadt',
       year: '2026',
       role: 'Unity 3D, C#, Blender & GLSL Shaders',
+      liveUrl: { label: 'aom.artjombecker.com ↗', href: 'https://aom.artjombecker.com' },
+      repoUrl: 'https://github.com/artjomartur',
       intro:
         'An interactive 3D serious game developed at TU Darmstadt that translates evidence-based Cognitive Behavioral Therapy (CBT) into tactile bridge-building puzzles.',
       outcomes: [
@@ -480,9 +486,19 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
           image: '/assets/images/projects/aom_thought_puzzle.jpg',
         },
         {
+          heading: 'Mental Bridge Statics & Stress-Testing',
+          body: 'Players identify cognitive distortions such as catastrophizing, place balanced counter-arguments as structural keystones, and test whether their bridge holds under load.',
+          image: '/assets/images/projects/aom_hero_statik.jpg',
+        },
+        {
           heading: 'The Little Fox & Color Psychology',
           body: 'Guided by a small fox wearing a hard hat and carrying a sketchbook, warm terracotta and amber palettes reduce cognitive stress during self-reflection.',
           image: '/assets/images/projects/aom_brandboard.jpg',
+        },
+        {
+          heading: 'Custom GLSL Shaders & Dreamlike Atmosphere',
+          body: 'Procedural GLSL shaders and Blender assets deliver calm volumetric depth-of-field and smooth frame rates across desktop and mobile.',
+          image: '/assets/images/projects/aom_hero_surreal.jpg',
         },
       ],
       nextSlug: 'shared-gaze',
@@ -494,6 +510,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'TU Darmstadt · Mixed Reality HCI',
       year: 'WS 2026/2027',
       role: 'HCI Researcher · Experimental Design',
+      repoUrl: 'https://github.com/artjomartur',
       intro:
         'Hands-On HCI Research Plan #9 investigating how spatial offsets and temporal lags in Mixed Reality shared-gaze visualizations affect collaborative performance, detection thresholds, and mutual trust.',
       outcomes: [
@@ -524,6 +541,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'Kinopolis (Eigeninitiative)',
       year: '2026',
       role: 'Software Engineer · React, Vite, Cloudflare Workers & D1',
+      liveUrl: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       intro:
         'Aus eigener Praxiserfahrung im Kinoservice konzipiert und entwickelt: Über 8 parallel bespielte Säle hinweg beseitigt Echtzeit-Transparenz über Auslastung, Theken-Stoßzeiten und Offline-First-Einlass Warteschlangen sowie manuelle Schicht-Tabellen.',
       outcomes: [
@@ -557,6 +575,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'Kinopolis Automation Suite',
       year: '2026',
       role: '3D Visual Direction · Deutscher Voiceover & Score',
+      liveUrl: { label: 'kinopolis.artjombecker.com ↗', href: 'https://kinopolis.artjombecker.com' },
       intro:
         'Ein 60-sekündiger deutscher 16:9-Produkttrailer mit 7 animierten 3D-Bären-Szenen, synchronisiertem Voiceover und orchestraler Vertonung zur Erklärung aller Betriebsmodule.',
       outcomes: [
@@ -585,6 +604,8 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'TU Darmstadt',
       year: '2026',
       role: 'Unity 3D, C#, Blender & GLSL-Shader',
+      liveUrl: { label: 'aom.artjombecker.com ↗', href: 'https://aom.artjombecker.com' },
+      repoUrl: 'https://github.com/artjomartur',
       intro:
         'Ein an der TU Darmstadt entwickeltes interaktives 3D Serious Game, das evidenzbasierte Kognitive Verhaltenstherapie (KVT) in greifbare Brückenbau-Rätsel übersetzt.',
       outcomes: [
@@ -599,9 +620,19 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
           image: '/assets/images/projects/aom_thought_puzzle.jpg',
         },
         {
+          heading: 'Gedankenbrücken & Statik-Belastungstest',
+          body: 'Spielende erkennen Denkverzerrungen wie Katastrophisieren, setzen ausgewogene Gegenargumente als tragende Bausteine ein und testen die Brücke unter Last.',
+          image: '/assets/images/projects/aom_hero_statik.jpg',
+        },
+        {
           heading: 'Der kleine Fuchs & Farbpsychologie',
           body: 'Begleitet von einem kleinen Fuchs mit Bauhelm und Skizzenbuch reduzieren warme Terrakotta- und Bernsteintöne kognitiven Stress bei der Selbstreflexion.',
           image: '/assets/images/projects/aom_brandboard.jpg',
+        },
+        {
+          heading: 'Custom GLSL-Shader & Ruhige Atmosphäre',
+          body: 'Prozedurale GLSL-Shader und Blender-Assets sorgen für sanfte Tiefenunschärfe und flüssige Frameraten auf Desktop und Mobilgeräten.',
+          image: '/assets/images/projects/aom_hero_surreal.jpg',
         },
       ],
       nextSlug: 'shared-gaze',
@@ -613,6 +644,7 @@ export const CASE_STUDIES_BY_LANG: Record<Lang, Record<string, CaseStudyDetail>>
       company: 'TU Darmstadt · Mixed Reality HCI',
       year: 'WS 2026/2027',
       role: 'HCI-Forschung · Experimentelles Design',
+      repoUrl: 'https://github.com/artjomartur',
       intro:
         'Hands-On HCI Research Plan #9: Untersuchung, wie räumliche Offsets und zeitliche Latenzen bei Shared-Gaze-Visualisierungen in Mixed Reality die Zusammenarbeit, Erkennungsschwellen und das gegenseitige Vertrauen beeinflussen.',
       outcomes: [

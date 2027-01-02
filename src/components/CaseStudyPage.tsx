@@ -37,6 +37,31 @@ export function CaseStudyPage({
           {study.company} · {study.year} · {study.role}
         </p>
 
+        {(study.liveUrl || study.repoUrl) && (
+          <div className="hero-cta-row" style={{ marginBottom: 28 }}>
+            {study.liveUrl && (
+              <a
+                href={study.liveUrl.href}
+                target="_blank"
+                rel="noreferrer"
+                className="pill-btn-primary"
+              >
+                {study.liveUrl.label}
+              </a>
+            )}
+            {study.repoUrl && (
+              <a
+                href={study.repoUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="pill-btn-secondary"
+              >
+                GitHub ↗
+              </a>
+            )}
+          </div>
+        )}
+
         <div className="case-body">
           <p>{study.intro}</p>
         </div>
